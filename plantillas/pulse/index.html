@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VOLTA Club — Entrenamiento, yoga y fuerza en Medellín</title>
+  <meta name="description" content="VOLTA Club: fuerza, HIIT, yoga y movilidad en grupos pequeños. Reserva tu clase de prueba gratis por WhatsApp.">
+  <meta name="theme-color" content="#f2ede4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff4a1c'/%3E%3Cpath d='M8 34h12l5-14 9 28 6-18 4 4h12' fill='none' stroke='%23121212' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Marca que hay JavaScript: sin esta clase todo el contenido se muestra sin animaciones -->
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__pulse)document.documentElement.classList.remove('js');},3000);</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ================= CABECERA ================= -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#inicio" aria-label="VOLTA Club, inicio">
+      <svg viewBox="0 0 44 24" width="44" height="24" aria-hidden="true"><path d="M2 13h9l4-9 6 17 5-12 3 4h13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>VOLTA</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Principal">
+      <a href="#programas">Programas</a>
+      <a href="#horario">Horario</a>
+      <a href="#coach">Coach</a>
+      <a href="#planes">Planes</a>
+      <a href="#faq">Preguntas</a>
+      <a class="nav-links-cta" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20reservar%20mi%20clase%20de%20prueba%20gratis." target="_blank" rel="noopener">Clase de prueba</a>
+    </nav>
+    <a class="btn btn-ink nav-cta magnetic" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20reservar%20mi%20clase%20de%20prueba%20gratis." target="_blank" rel="noopener">Clase de prueba</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-disc" data-depth="0.05"></div>
+        <div class="hero-ring" data-depth="0.09"></div>
+        <svg class="hero-ecg" viewBox="0 0 1600 300" preserveAspectRatio="none">
+          <path pathLength="1" d="M0 170h330l28-60 34 120 30-190 40 250 34-150 22 30h180l26-44 30 88 28-150 36 190 30-84h200l30-70 36 140 32-210 40 260 32-140 24 20h358"/>
+        </svg>
+        <span class="hero-spark hero-spark-a" data-depth="0.16"></span>
+        <span class="hero-spark hero-spark-b" data-depth="0.12"></span>
+      </div>
+
+      <div class="hero-top">
+        <p class="hero-tag"><i></i> Cupos abiertos · ciclo de enero</p>
+        <p class="hero-loc">Laureles, Medellín<br>Lun – Sáb · 5:30 a. m. – 9:00 p. m.</p>
+      </div>
+
+      <h1 class="hero-title" aria-label="Mueve el cuerpo. Sube el pulso.">
+        <span class="hero-row" aria-hidden="true">
+          <span class="line"><span class="line-in">MUEVE</span></span>
+          <span class="line"><span class="line-in">EL <em>CUERPO</em></span></span>
+        </span>
+        <span class="hero-row" aria-hidden="true">
+          <span class="line"><span class="line-in">SUBE</span></span>
+          <span class="line"><span class="line-in">EL <b>PULSO</b></span></span>
+        </span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-lead">Fuerza, HIIT, yoga y movilidad en grupos de máximo 12 personas, con un coach que sabe tu nombre. 45 minutos que sí te caben en el día.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent btn-lg magnetic" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20reservar%20mi%20clase%20de%20prueba%20gratis." target="_blank" rel="noopener">
+            Reserva tu clase gratis
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-line btn-lg" href="#horario">Ver horario</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong><span>personas máximo por clase</span></li>
+          <li><strong>38</strong><span>clases cada semana</span></li>
+          <li><strong>4,9</strong><span>de 5 en 310 reseñas</span></li>
+        </ul>
+      </div>
+
+      <a class="hero-badge" href="#planes" aria-label="Primera clase gratis, ver planes" data-depth="0.2">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="badgePath" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs>
+          <text><textPath href="#badgePath" textLength="486">PRIMERA CLASE GRATIS ✦ PRIMERA CLASE GRATIS ✦ </textPath></text>
+        </svg>
+        <span>↓</span>
+      </a>
+    </section>
+
+    <!-- ================= MARQUESINA ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Fuerza</span><i>✦</i><span>HIIT 45</span><i>✦</i><span>Yoga Flow</span><i>✦</i><span>Movilidad</span><i>✦</i><span>Box</span><i>✦</i><span>Respira</span><i>✦</i>
+        <span>Fuerza</span><i>✦</i><span>HIIT 45</span><i>✦</i><span>Yoga Flow</span><i>✦</i><span>Movilidad</span><i>✦</i><span>Box</span><i>✦</i><span>Respira</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= MANIFIESTO ================= -->
+    <section class="manifesto">
+      <p class="eyebrow" data-reveal>Por qué VOLTA</p>
+      <p class="manifesto-text" data-split>No vendemos sufrimiento ni retos de 21 días. Entrenamos personas con trabajo, familia y poco tiempo para que se sientan fuertes, se muevan sin dolor y quieran volver mañana.</p>
+    </section>
+
+    <!-- ================= PROGRAMAS (tira horizontal fijada en escritorio) ================= -->
+    <section class="programs" id="programas">
+      <div class="programs-sticky">
+        <div class="programs-head">
+          <div>
+            <p class="eyebrow" data-reveal>Programas</p>
+            <h2 class="h-display" data-split>Cinco formas de moverte</h2>
+          </div>
+          <p class="programs-hint" data-reveal><span class="hint-desktop">Sigue bajando</span><span class="hint-mobile">Desliza</span> <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+        </div>
+
+        <div class="programs-viewport" tabindex="0" role="region" aria-label="Programas de entrenamiento">
+          <ul class="programs-track">
+            <li class="program program-ink tilt">
+              <span class="program-num">01</span>
+              <div class="program-body">
+                <h3>Fuerza</h3>
+                <p>Sentadilla, peso muerto y empujes con técnica supervisada. Subes cargas con un plan de 8 semanas, no al azar.</p>
+              </div>
+              <dl class="program-meta">
+                <div><dt>Duración</dt><dd>50 min</dd></div>
+                <div><dt>Nivel</dt><dd>Todos</dd></div>
+                <div><dt>Intensidad</dt><dd class="bars" aria-label="4 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div>
+              </dl>
+            </li>
+            <li class="program program-accent tilt">
+              <span class="program-num">02</span>
+              <div class="program-body">
+                <h3>HIIT 45</h3>
+                <p>Intervalos cortos, pulsaciones altas y música que empuja. Quemas, sudas y sales en 45 minutos exactos.</p>
+              </div>
+              <dl class="program-meta">
+                <div><dt>Duración</dt><dd>45 min</dd></div>
+                <div><dt>Nivel</dt><dd>Intermedio</dd></div>
+                <div><dt>Intensidad</dt><dd class="bars" aria-label="5 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div>
+              </dl>
+            </li>
+            <li class="program program-sand tilt">
+              <span class="program-num">03</span>
+              <div class="program-body">
+                <h3>Yoga Flow</h3>
+                <p>Vinyasa a ritmo de respiración. Fuerza en el centro, hombros abiertos y la cabeza por fin en silencio.</p>
+              </div>
+              <dl class="program-meta">
+                <div><dt>Duración</dt><dd>60 min</dd></div>
+                <div><dt>Nivel</dt><dd>Todos</dd></div>
+                <div><dt>Intensidad</dt><dd class="bars" aria-label="2 de 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></dd></div>
+              </dl>
+            </li>
+            <li class="program program-ink tilt">
+              <span class="program-num">04</span>
+              <div class="program-body">
+                <h3>Movilidad</h3>
+                <p>Caderas, columna y tobillos que vuelven a moverse. La clase que agradece tu espalda después de ocho horas sentado.</p>
+              </div>
+              <dl class="program-meta">
+                <div><dt>Duración</dt><dd>40 min</dd></div>
+                <div><dt>Nivel</dt><dd>Principiante</dd></div>
+                <div><dt>Intensidad</dt><dd class="bars" aria-label="1 de 5"><i class="on"></i><i></i><i></i><i></i><i></i></dd></div>
+              </dl>
+            </li>
+            <li class="program program-line tilt">
+              <span class="program-num">05</span>
+              <div class="program-body">
+                <h3>Box</h3>
+                <p>Guantes, saco y combinaciones. Coordinación, cardio y la mejor forma conocida de soltar un mal día.</p>
+              </div>
+              <dl class="program-meta">
+                <div><dt>Duración</dt><dd>50 min</dd></div>
+                <div><dt>Nivel</dt><dd>Todos</dd></div>
+                <div><dt>Intensidad</dt><dd class="bars" aria-label="4 de 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div>
+              </dl>
+            </li>
+            <li class="program program-cta">
+              <p>¿No sabes por cuál empezar?</p>
+              <a class="btn btn-ink magnetic" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20no%20s%C3%A9%20qu%C3%A9%20programa%20me%20conviene.%20%C2%BFMe%20ayudan%20a%20elegir%3F" target="_blank" rel="noopener">Te ayudamos a elegir</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HORARIO ================= -->
+    <section class="schedule" id="horario">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Horario semanal</p>
+        <h2 class="h-display" data-split>Elige tu hora</h2>
+        <p class="section-sub" data-reveal>Reservas tu cupo por WhatsApp hasta 30 minutos antes. Si no puedes ir, cancelas sin costo.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Días de la semana">
+        <button class="tab" role="tab" type="button" id="tab-lun" aria-controls="dia-lun" aria-selected="true">Lun</button>
+        <button class="tab" role="tab" type="button" id="tab-mar" aria-controls="dia-mar" aria-selected="false" tabindex="-1">Mar</button>
+        <button class="tab" role="tab" type="button" id="tab-mie" aria-controls="dia-mie" aria-selected="false" tabindex="-1">Mié</button>
+        <button class="tab" role="tab" type="button" id="tab-jue" aria-controls="dia-jue" aria-selected="false" tabindex="-1">Jue</button>
+        <button class="tab" role="tab" type="button" id="tab-vie" aria-controls="dia-vie" aria-selected="false" tabindex="-1">Vie</button>
+        <button class="tab" role="tab" type="button" id="tab-sab" aria-controls="dia-sab" aria-selected="false" tabindex="-1">Sáb</button>
+      </div>
+
+      <div class="panels">
+        <div class="panel" role="tabpanel" id="dia-lun" aria-labelledby="tab-lun">
+          <h3 class="panel-day">Lunes</h3>
+          <ul class="slots">
+            <li><time>5:30 a. m.</time><b>Fuerza</b><span>Coach Mariana</span><em>3 cupos</em></li>
+            <li><time>7:00 a. m.</time><b>HIIT 45</b><span>Coach Tomás</span><em>5 cupos</em></li>
+            <li><time>12:15 p. m.</time><b>Movilidad</b><span>Coach Lina</span><em>8 cupos</em></li>
+            <li><time>6:00 p. m.</time><b>Fuerza</b><span>Coach Mariana</span><em class="low">1 cupo</em></li>
+            <li><time>7:30 p. m.</time><b>Yoga Flow</b><span>Coach Lina</span><em>6 cupos</em></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="dia-mar" aria-labelledby="tab-mar">
+          <h3 class="panel-day">Martes</h3>
+          <ul class="slots">
+            <li><time>5:30 a. m.</time><b>HIIT 45</b><span>Coach Tomás</span><em>4 cupos</em></li>
+            <li><time>7:00 a. m.</time><b>Yoga Flow</b><span>Coach Lina</span><em>7 cupos</em></li>
+            <li><time>12:15 p. m.</time><b>Box</b><span>Coach Andrés</span><em>6 cupos</em></li>
+            <li><time>6:00 p. m.</time><b>Box</b><span>Coach Andrés</span><em>2 cupos</em></li>
+            <li><time>7:30 p. m.</time><b>Fuerza</b><span>Coach Mariana</span><em>4 cupos</em></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="dia-mie" aria-labelledby="tab-mie">
+          <h3 class="panel-day">Miércoles</h3>
+          <ul class="slots">
+            <li><time>5:30 a. m.</time><b>Fuerza</b><span>Coach Mariana</span><em>5 cupos</em></li>
+            <li><time>7:00 a. m.</time><b>Movilidad</b><span>Coach Lina</span><em>9 cupos</em></li>
+            <li><time>12:15 p. m.</time><b>HIIT 45</b><span>Coach Tomás</span><em>3 cupos</em></li>
+            <li><time>6:00 p. m.</time><b>HIIT 45</b><span>Coach Tomás</span><em class="low">1 cupo</em></li>
+            <li><time>7:30 p. m.</time><b>Yoga Flow</b><span>Coach Lina</span><em>5 cupos</em></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="dia-jue" aria-labelledby="tab-jue">
+          <h3 class="panel-day">Jueves</h3>
+          <ul class="slots">
+            <li><time>5:30 a. m.</time><b>Box</b><span>Coach Andrés</span><em>6 cupos</em></li>
+            <li><time>7:00 a. m.</time><b>Fuerza</b><span>Coach Mariana</span><em>2 cupos</em></li>
+            <li><time>12:15 p. m.</time><b>Yoga Flow</b><span>Coach Lina</span><em>8 cupos</em></li>
+            <li><time>6:00 p. m.</time><b>Fuerza</b><span>Coach Mariana</span><em>3 cupos</em></li>
+            <li><time>7:30 p. m.</time><b>Movilidad</b><span>Coach Lina</span><em>7 cupos</em></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="dia-vie" aria-labelledby="tab-vie">
+          <h3 class="panel-day">Viernes</h3>
+          <ul class="slots">
+            <li><time>5:30 a. m.</time><b>HIIT 45</b><span>Coach Tomás</span><em>5 cupos</em></li>
+            <li><time>7:00 a. m.</time><b>Fuerza</b><span>Coach Mariana</span><em>4 cupos</em></li>
+            <li><time>12:15 p. m.</time><b>Movilidad</b><span>Coach Lina</span><em>9 cupos</em></li>
+            <li><time>5:30 p. m.</time><b>Box</b><span>Coach Andrés</span><em>4 cupos</em></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="dia-sab" aria-labelledby="tab-sab">
+          <h3 class="panel-day">Sábado</h3>
+          <ul class="slots">
+            <li><time>7:00 a. m.</time><b>HIIT 45</b><span>Coach Tomás</span><em>2 cupos</em></li>
+            <li><time>8:30 a. m.</time><b>Yoga Flow al aire libre</b><span>Coach Lina</span><em>10 cupos</em></li>
+            <li><time>10:00 a. m.</time><b>Fuerza para principiantes</b><span>Coach Mariana</span><em>6 cupos</em></li>
+          </ul>
+        </div>
+      </div>
+
+      <a class="btn btn-ink schedule-cta magnetic" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20reservar%20un%20cupo%20en%20una%20clase." target="_blank" rel="noopener">Reservar cupo por WhatsApp</a>
+    </section>
+
+    <!-- ================= PALABRAS QUE SE MUEVEN CON EL SCROLL ================= -->
+    <div class="slide-words" aria-hidden="true">
+      <p data-scrollx="-1">Fuerza <i>✦</i> Ritmo <i>✦</i> Calma <i>✦</i> Fuerza <i>✦</i> Ritmo <i>✦</i> Calma</p>
+      <p class="outline" data-scrollx="1">Respira <i>✦</i> Empuja <i>✦</i> Repite <i>✦</i> Respira <i>✦</i> Empuja <i>✦</i> Repite</p>
+    </div>
+
+    <!-- ================= COACH ================= -->
+    <section class="coach" id="coach">
+      <div class="coach-art tilt" data-reveal aria-hidden="true">
+        <span class="coach-initials">MR</span>
+        <span class="coach-chip coach-chip-a">NSCA-CPT</span>
+        <span class="coach-chip coach-chip-b">RYT 200</span>
+        <svg class="coach-wave" viewBox="0 0 400 80" preserveAspectRatio="none"><path d="M0 44h86l10-22 12 44 12-62 14 80 12-48 8 8h70l10-18 12 36 10-52 14 64 10-30h110" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="coach-copy">
+        <p class="eyebrow" data-reveal>Tu coach</p>
+        <h2 class="h-display" data-split>Mariana Restrepo</h2>
+        <p data-reveal>Fundó VOLTA después de once años entrenando deportistas y oficinistas con la misma idea: la constancia le gana a la intensidad. Diseña cada ciclo de ocho semanas y revisa tu técnica en persona.</p>
+        <ul class="coach-list">
+          <li data-reveal><b>11 años</b> entrenando grupos pequeños</li>
+          <li data-reveal><b>Certificada</b> en fuerza (NSCA) y yoga (RYT 200)</li>
+          <li data-reveal><b>Especialista</b> en volver a entrenar después de una lesión</li>
+        </ul>
+        <a class="link-arrow" href="#" data-reveal>@volta.club en Instagram
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= RESULTADOS ================= -->
+    <section class="results" id="resultados">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Resultados</p>
+        <h2 class="h-display" data-split>Los números de la constancia</h2>
+      </div>
+      <ul class="counters">
+        <li data-reveal><strong><span data-count="1240">1.240</span></strong><span>personas han entrenado con nosotros</span></li>
+        <li data-reveal><strong><span data-count="92">92</span>%</strong><span>sigue entrenando después de 3 meses</span></li>
+        <li data-reveal><strong><span data-count="38">38</span></strong><span>clases guiadas cada semana</span></li>
+        <li data-reveal><strong><span data-count="7">7</span></strong><span>años abriendo a las 5:30 a. m.</span></li>
+      </ul>
+    </section>
+
+    <!-- ================= PLANES ================= -->
+    <section class="plans" id="planes">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Planes</p>
+        <h2 class="h-display" data-split>Sin matrícula. Sin permanencia.</h2>
+        <p class="section-sub" data-reveal>Pagas mes a mes y cambias de plan cuando quieras. La primera clase va por nuestra cuenta.</p>
+      </div>
+      <div class="plan-grid">
+        <article class="plan" data-reveal>
+          <h3>Arranque</h3>
+          <p class="plan-for">Para empezar sin presión</p>
+          <p class="plan-price"><strong>$140.000</strong><span>/mes</span></p>
+          <ul>
+            <li>8 clases al mes</li>
+            <li>Cualquier programa</li>
+            <li>Evaluación inicial de movilidad</li>
+            <li>Reserva por WhatsApp</li>
+          </ul>
+          <a class="btn btn-line" data-plan="Arranque" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20el%20plan%20Arranque%20(%24140.000%2Fmes)." target="_blank" rel="noopener">Quiero Arranque</a>
+        </article>
+
+        <article class="plan plan-featured" data-reveal>
+          <span class="plan-flag">El más elegido</span>
+          <h3>Ritmo</h3>
+          <p class="plan-for">Para entrenar de verdad</p>
+          <p class="plan-price"><strong>$230.000</strong><span>/mes</span></p>
+          <ul>
+            <li>Clases ilimitadas</li>
+            <li>Plan de fuerza de 8 semanas</li>
+            <li>Seguimiento mensual de avances</li>
+            <li>1 invitado gratis al mes</li>
+            <li>Prioridad en la lista de espera</li>
+          </ul>
+          <a class="btn btn-accent magnetic" data-plan="Ritmo" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20el%20plan%20Ritmo%20(%24230.000%2Fmes)." target="_blank" rel="noopener">Quiero Ritmo</a>
+        </article>
+
+        <article class="plan" data-reveal>
+          <h3>Uno a uno</h3>
+          <p class="plan-for">Para un objetivo concreto</p>
+          <p class="plan-price"><strong>$520.000</strong><span>/mes</span></p>
+          <ul>
+            <li>8 sesiones personales con coach</li>
+            <li>Clases grupales ilimitadas</li>
+            <li>Plan a tu medida y a tu horario</li>
+            <li>Guía de alimentación sencilla</li>
+          </ul>
+          <a class="btn btn-line" data-plan="Uno a uno" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20el%20plan%20Uno%20a%20uno%20(%24520.000%2Fmes)." target="_blank" rel="noopener">Quiero Uno a uno</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIOS ================= -->
+    <section class="voices" id="testimonios">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Lo que dicen</p>
+        <h2 class="h-display" data-split>Gente que volvió mañana</h2>
+      </div>
+      <div class="voice-grid">
+        <figure class="voice" data-reveal>
+          <blockquote>“Llevaba tres gimnasios pagados y abandonados. Aquí me escriben si falto dos días. Voy por mi mes número catorce.”</blockquote>
+          <figcaption><span class="voice-avatar" aria-hidden="true">CG</span><span><b>Camila Giraldo</b><br>Plan Ritmo · diseñadora</span></figcaption>
+        </figure>
+        <figure class="voice voice-accent" data-reveal>
+          <blockquote>“Entré con dolor de espalda y miedo a las pesas. Hoy levanto mi propio peso y duermo mejor que a los veinte.”</blockquote>
+          <figcaption><span class="voice-avatar" aria-hidden="true">JO</span><span><b>Julián Ospina</b><br>Plan Uno a uno · contador</span></figcaption>
+        </figure>
+        <figure class="voice" data-reveal>
+          <blockquote>“La clase de las 5:30 es lo único de mi día que no negocio. Cuarenta y cinco minutos y ya gané.”</blockquote>
+          <figcaption><span class="voice-avatar" aria-hidden="true">PA</span><span><b>Paula Arango</b><br>Plan Ritmo · médica</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= PREGUNTAS ================= -->
+    <section class="faq" id="faq">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Preguntas frecuentes</p>
+        <h2 class="h-display" data-split>Antes de venir</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" name="faq" data-reveal>
+          <summary>Nunca he entrenado, ¿puedo empezar?<i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Sí. La mitad de quienes llegan empiezan desde cero. En tu primera clase hacemos una evaluación corta y el coach adapta cada ejercicio a tu nivel.</p></div>
+        </details>
+        <details class="faq-item" name="faq" data-reveal>
+          <summary>¿Cómo funciona la clase de prueba?<i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Nos escribes por WhatsApp, eliges día y hora, y vienes. No pagas ni dejas datos de tarjeta. Si te gusta, eliges plan al salir.</p></div>
+        </details>
+        <details class="faq-item" name="faq" data-reveal>
+          <summary>¿Qué pasa si un mes no puedo ir?<i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Puedes congelar tu plan hasta 30 días al año sin costo. Solo avísanos antes de la fecha de renovación.</p></div>
+        </details>
+        <details class="faq-item" name="faq" data-reveal>
+          <summary>¿Tienen duchas y parqueadero?<i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Tenemos duchas, casilleros con candado y parqueadero para bicicletas y motos. Para carros hay zona azul a media cuadra.</p></div>
+        </details>
+        <details class="faq-item" name="faq" data-reveal>
+          <summary>¿Qué medios de pago reciben?<i aria-hidden="true"></i></summary>
+          <div class="faq-body"><p>Transferencia, Nequi, Daviplata, tarjeta débito y crédito. El cobro es mensual y no hay cláusula de permanencia.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ================= LLAMADA FINAL ================= -->
+    <section class="final">
+      <p class="final-kicker" data-reveal>Tu primera clase es gratis</p>
+      <h2 class="final-title" aria-label="Empieza hoy">
+        <span class="line" aria-hidden="true"><span class="line-in">EMPIEZA</span></span>
+        <span class="line" aria-hidden="true"><span class="line-in"><em>HOY</em></span></span>
+      </h2>
+      <a class="btn btn-ink btn-xl magnetic" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20reservar%20mi%20clase%20de%20prueba%20gratis." target="_blank" rel="noopener">
+        Escríbenos por WhatsApp
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+  </main>
+
+  <!-- ================= PIE ================= -->
+  <footer class="footer">
+    <div class="footer-top">
+      <a class="logo logo-lg" href="#inicio" aria-label="VOLTA Club, inicio">
+        <svg viewBox="0 0 44 24" width="66" height="36" aria-hidden="true"><path d="M2 13h9l4-9 6 17 5-12 3 4h13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>VOLTA</span>
+      </a>
+      <div class="footer-col">
+        <h3>Visítanos</h3>
+        <p>Circular 4 # 70-15, Laureles<br>Medellín, Colombia</p>
+      </div>
+      <div class="footer-col">
+        <h3>Horario</h3>
+        <p>Lun – Vie · 5:30 a. m. – 9:00 p. m.<br>Sábado · 7:00 a. m. – 12:00 m.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="https://wa.me/573000000000" target="_blank" rel="noopener">WhatsApp 300 000 0000</a></li>
+          <li><a href="#">@volta.club</a></li>
+          <li><a href="mailto:hola@voltaclub.example">hola@voltaclub.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> VOLTA Club. Marca ficticia de demostración.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- ================= WHATSAPP FLOTANTE ================= -->
+  <a class="wa-float" href="https://wa.me/573000000000?text=Hola%20VOLTA%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3.5 20.5l1.3-4.6A8.5 8.5 0 1 1 8.2 19.300z"/><path fill="currentColor" d="M9.300 7.600c-.300 0-.700.100-1 .500-.400.400-1 1-1 2.300 0 1.300 1 2.600 1.100 2.800.200.200 2 3.100 4.900 4.200 2.400.900 2.900.700 3.400.700.500-.100 1.700-.700 1.900-1.300.200-.700.200-1.200.200-1.300-.100-.200-.300-.200-.600-.400l-1.900-.900c-.300-.100-.500-.100-.700.200l-.800 1c-.200.200-.300.200-.600.100-1.500-.700-2.500-1.500-3.400-3-.200-.400.200-.500.700-1.400.100-.200 0-.400 0-.500l-.900-2.100c-.200-.500-.400-.500-.600-.500z" transform="translate(-1.200 -0.800) scale(1.02)"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+  <script src="../preview-bar.js" data-template="Pulse" data-tier="premium" defer></script>
+</body>
+</html>

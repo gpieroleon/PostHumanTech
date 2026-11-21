@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elio Varga — Fotografía de arquitectura y paisaje</title>
+  <meta name="description" content="Portafolio de Elio Varga, fotógrafo de arquitectura y paisaje en Medellín. Obra seleccionada, encargos para estudios de arquitectura y copias de autor.">
+  <meta name="theme-color" content="#f4f0e8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/espiral-blanca.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#obra">Saltar a la obra</a>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="top" id="top">
+    <a class="top-brand" href="#inicio" aria-label="Elio Varga, inicio">Elio Varga<sup>®</sup></a>
+    <nav class="top-nav" aria-label="Principal">
+      <a href="#obra">Obra</a>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#trayectoria">Trayectoria</a>
+    </nav>
+    <a class="top-cta" href="#contacto"><span class="dot" aria-hidden="true"></span>Disponible para encargos</a>
+    <button class="top-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="top-menu-label">Menú</span>
+    </button>
+  </header>
+
+  <!-- Menú móvil a pantalla completa -->
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menú móvil">
+      <a href="#obra"><span>01</span>Obra</a>
+      <a href="#sobre"><span>02</span>Sobre mí</a>
+      <a href="#servicios"><span>03</span>Servicios</a>
+      <a href="#trayectoria"><span>04</span>Trayectoria</a>
+      <a href="#contacto"><span>05</span>Contacto</a>
+    </nav>
+    <p class="menu-foot">Medellín, Colombia · Disponible para encargos</p>
+  </div>
+
+  <main>
+    <!-- ============ 1 · INICIO (HERO) ============ -->
+    <section class="hero" id="inicio">
+      <p class="hero-meta hero-meta-a line"><span>Portafolio 2021 — 2026</span></p>
+      <p class="hero-meta hero-meta-b line"><span>Medellín, Colombia<br>6.2442° N, 75.5812° O</span></p>
+
+      <h1 class="hero-title" aria-label="Elio Varga">
+        <span class="line"><span>Elio</span></span>
+        <span class="line line-b"><span><em>Varga</em></span></span>
+      </h1>
+
+      <figure class="hero-figure">
+        <div class="hero-img curtain">
+          <img src="img/espiral-blanca.webp" width="1600" height="1213" alt="Escalera de caracol blanca fotografiada desde arriba, en blanco y negro" fetchpriority="high" data-parallax>
+        </div>
+        <figcaption><span>Descenso</span><span>Arquitectura · 2025</span></figcaption>
+      </figure>
+
+      <p class="hero-lede line"><span>Fotografío edificios y territorios como lo que son: <em>luz detenida.</em> Arquitectura, paisaje y copias de autor en blanco y negro.</span></p>
+
+      <a class="hero-scroll" href="#obra"><span>Ver la obra</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ 2 · OBRA SELECCIONADA ============ -->
+    <section class="work" id="obra">
+      <header class="sec-head">
+        <p class="sec-num reveal">(01)</p>
+        <h2 class="sec-title reveal">Obra <em>seleccionada</em></h2>
+        <p class="sec-note reveal">Doce imágenes de tres series en curso. Toca cualquiera para verla a pantalla completa.</p>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="Filtrar obra por serie">
+        <button type="button" class="filter is-active" data-filter="todo" aria-pressed="true">Todo <sup>12</sup></button>
+        <button type="button" class="filter" data-filter="arquitectura" aria-pressed="false">Arquitectura <sup>5</sup></button>
+        <button type="button" class="filter" data-filter="abstraccion" aria-pressed="false">Abstracción <sup>3</sup></button>
+        <button type="button" class="filter" data-filter="paisaje" aria-pressed="false">Paisaje <sup>4</sup></button>
+      </div>
+      <p class="sr-only" id="filterStatus" aria-live="polite"></p>
+
+      <!-- Para añadir una foto: copia un bloque <figure class="shot"> completo,
+           cambia data-cat (arquitectura | abstraccion | paisaje), las rutas,
+           width/height y los textos. La versión -800 es la miniatura. -->
+      <div class="grid" id="grid">
+
+        <figure class="shot reveal" data-cat="arquitectura">
+          <button type="button" class="shot-btn" data-full="img/espiral-blanca.webp" data-w="1600" data-h="1213">
+            <span class="shot-img"><img src="img/espiral-blanca-800.webp" width="800" height="607" loading="lazy" alt="Escalera de caracol blanca vista desde arriba"></span>
+          </button>
+          <figcaption><span class="shot-n">01</span><span class="shot-t">Descenso</span><span class="shot-m">Arquitectura · 2025</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="arquitectura">
+          <button type="button" class="shot-btn" data-full="img/torre.webp" data-w="1200" data-h="1500">
+            <span class="shot-img"><img src="img/torre-800.webp" width="800" height="1000" loading="lazy" alt="Torre de hormigón en contrapicado contra un cielo negro"></span>
+          </button>
+          <figcaption><span class="shot-n">02</span><span class="shot-t">Torre norte</span><span class="shot-m">Arquitectura · 2024</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="paisaje">
+          <button type="button" class="shot-btn" data-full="img/muelle-niebla.webp" data-w="1600" data-h="947">
+            <span class="shot-img"><img src="img/muelle-niebla-800.webp" width="800" height="473" loading="lazy" alt="Muelle de madera que entra en un mar cubierto de niebla"></span>
+          </button>
+          <figcaption><span class="shot-n">03</span><span class="shot-t">Muelle, 6:40 a. m.</span><span class="shot-m">Paisaje · 2025</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="abstraccion">
+          <button type="button" class="shot-btn" data-full="img/sombras.webp" data-w="1600" data-h="1067">
+            <span class="shot-img"><img src="img/sombras-800.webp" width="800" height="533" loading="lazy" alt="Sombras diagonales de una reja sobre un muro de hormigón"></span>
+          </button>
+          <figcaption><span class="shot-n">04</span><span class="shot-t">Reloj de sol</span><span class="shot-m">Abstracción · 2023</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="arquitectura">
+          <button type="button" class="shot-btn" data-full="img/reticula.webp" data-w="1200" data-h="1600">
+            <span class="shot-img"><img src="img/reticula-800.webp" width="800" height="1067" loading="lazy" alt="Techo de casetones en retícula diagonal"></span>
+          </button>
+          <figcaption><span class="shot-n">05</span><span class="shot-t">Retícula</span><span class="shot-m">Arquitectura · 2024</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="paisaje">
+          <button type="button" class="shot-btn" data-full="img/dunas.webp" data-w="1600" data-h="1200">
+            <span class="shot-img"><img src="img/dunas-800.webp" width="800" height="600" loading="lazy" alt="Cresta de una duna iluminada por la última luz del día"></span>
+          </button>
+          <figcaption><span class="shot-n">06</span><span class="shot-t">Cresta</span><span class="shot-m">Paisaje · 2022</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="abstraccion">
+          <button type="button" class="shot-btn" data-full="img/cristal.webp" data-w="1200" data-h="1600">
+            <span class="shot-img"><img src="img/cristal-800.webp" width="800" height="1067" loading="lazy" alt="Fachada de vidrio en cuadrícula vista desde abajo"></span>
+          </button>
+          <figcaption><span class="shot-n">07</span><span class="shot-t">Piel de vidrio</span><span class="shot-m">Abstracción · 2024</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="arquitectura">
+          <button type="button" class="shot-btn" data-full="img/espiral-oscura.webp" data-w="1600" data-h="1600">
+            <span class="shot-img"><img src="img/espiral-oscura-800.webp" width="800" height="800" loading="lazy" alt="Hueco de escalera en espiral, oscuro, con una ventana al fondo"></span>
+          </button>
+          <figcaption><span class="shot-n">08</span><span class="shot-t">Pozo</span><span class="shot-m">Arquitectura · 2023</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="paisaje">
+          <button type="button" class="shot-btn" data-full="img/cordillera.webp" data-w="1600" data-h="800">
+            <span class="shot-img"><img src="img/cordillera-800.webp" width="800" height="400" loading="lazy" alt="Cordillera sobre un campo de dunas bajo un cielo barrido por el viento"></span>
+          </button>
+          <figcaption><span class="shot-n">09</span><span class="shot-t">Cordillera</span><span class="shot-m">Paisaje · 2022</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="abstraccion">
+          <button type="button" class="shot-btn" data-full="img/vela.webp" data-w="1600" data-h="1035">
+            <span class="shot-img"><img src="img/vela-800.webp" width="800" height="518" loading="lazy" alt="Aristas blancas de una cubierta recortadas contra el cielo"></span>
+          </button>
+          <figcaption><span class="shot-n">10</span><span class="shot-t">Vela</span><span class="shot-m">Abstracción · 2025</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="arquitectura">
+          <button type="button" class="shot-btn" data-full="img/ascenso.webp" data-w="1600" data-h="2400">
+            <span class="shot-img"><img src="img/ascenso-800.webp" width="800" height="1200" loading="lazy" alt="Rascacielos de balcones repetidos en contrapicado extremo"></span>
+          </button>
+          <figcaption><span class="shot-n">11</span><span class="shot-t">Ascenso</span><span class="shot-m">Arquitectura · 2021</span></figcaption>
+        </figure>
+
+        <figure class="shot reveal" data-cat="paisaje">
+          <button type="button" class="shot-btn" data-full="img/muelle.webp" data-w="1600" data-h="1067">
+            <span class="shot-img"><img src="img/muelle-800.webp" width="800" height="533" loading="lazy" alt="Muelle largo sobre el mar en larga exposición"></span>
+          </button>
+          <figcaption><span class="shot-n">12</span><span class="shot-t">Marea baja</span><span class="shot-m">Paisaje · 2023</span></figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ============ 3 · SOBRE MÍ ============ -->
+    <section class="about" id="sobre">
+      <header class="sec-head">
+        <p class="sec-num reveal">(02)</p>
+        <h2 class="sec-title reveal">Sobre <em>mí</em></h2>
+      </header>
+
+      <div class="about-grid">
+        <figure class="about-figure reveal">
+          <div class="curtain">
+            <img src="img/ascenso-800.webp" width="800" height="1200" loading="lazy" alt="Detalle de la serie Ascenso: balcones repetidos hacia el cielo">
+          </div>
+          <figcaption>Serie «Ascenso», 2021</figcaption>
+        </figure>
+
+        <div class="about-text">
+          <p class="about-quote reveal">Llego antes que la luz y me voy cuando ya no queda. Entre una cosa y otra, <em>espero.</em></p>
+          <div class="about-cols">
+            <p class="reveal">Soy Elio Varga, fotógrafo. Empecé midiendo edificios como delineante y terminé midiéndolos con una cámara: me interesa el momento en que una fachada deja de ser un plano y se vuelve sombra.</p>
+            <p class="reveal">Trabajo con estudios de arquitectura, promotoras y editoriales, y sostengo en paralelo una obra personal de paisaje en blanco y negro que se vende en copias numeradas.</p>
+          </div>
+          <dl class="facts reveal">
+            <div><dt>Base</dt><dd>Medellín · viajo por encargo</dd></div>
+            <div><dt>Desde</dt><dd>2014</dd></div>
+            <div><dt>Formato</dt><dd>Medio formato digital y 4×5</dd></div>
+            <div><dt>Idiomas</dt><dd>Español, inglés, italiano</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4 · SERVICIOS ============ -->
+    <section class="services" id="servicios">
+      <header class="sec-head">
+        <p class="sec-num reveal">(03)</p>
+        <h2 class="sec-title reveal">Lo que <em>hago</em></h2>
+      </header>
+
+      <ol class="svc">
+        <li class="svc-row reveal">
+          <span class="svc-n">01</span>
+          <h3>Arquitectura e interiorismo</h3>
+          <p>Reportajes de obra terminada para estudios y promotoras: exteriores, interiores y detalle, con una jornada de luz planificada.</p>
+          <span class="svc-tag">Desde 1 jornada</span>
+        </li>
+        <li class="svc-row reveal">
+          <span class="svc-n">02</span>
+          <h3>Paisaje y territorio</h3>
+          <p>Series de autor sobre un lugar: fincas, hoteles, reservas y proyectos de ciudad que necesitan una mirada propia.</p>
+          <span class="svc-tag">Por proyecto</span>
+        </li>
+        <li class="svc-row reveal">
+          <span class="svc-n">03</span>
+          <h3>Editorial y prensa</h3>
+          <p>Imágenes para revistas, libros y memorias de proyecto, entregadas listas para imprenta y para web.</p>
+          <span class="svc-tag">Licencia incluida</span>
+        </li>
+        <li class="svc-row reveal">
+          <span class="svc-n">04</span>
+          <h3>Copias de autor</h3>
+          <p>Ediciones numeradas y firmadas en papel de algodón, enmarcadas o en carpeta. Tiradas de 12 ejemplares por imagen.</p>
+          <span class="svc-tag">Edición de 12</span>
+        </li>
+      </ol>
+
+      <p class="svc-note reveal"><strong>Encargos.</strong> Acepto un número limitado de proyectos por trimestre. Cuéntame el lugar, las fechas y el uso de las imágenes, y te respondo con una propuesta cerrada en 48 horas.</p>
+    </section>
+
+    <!-- ============ 5 · TRAYECTORIA (exposiciones, clientes, testimonio) ============ -->
+    <section class="path" id="trayectoria">
+      <header class="sec-head">
+        <p class="sec-num reveal">(04)</p>
+        <h2 class="sec-title reveal">Trayectoria</h2>
+      </header>
+
+      <div class="path-grid">
+        <ul class="cv">
+          <li class="reveal"><span class="cv-y">2026</span><span class="cv-t">«Luz detenida» — individual</span><span class="cv-p">Sala Norte, Medellín</span></li>
+          <li class="reveal"><span class="cv-y">2025</span><span class="cv-t">Premio Mirada de Arquitectura</span><span class="cv-p">Mención de honor</span></li>
+          <li class="reveal"><span class="cv-y">2024</span><span class="cv-t">«Territorios» — colectiva</span><span class="cv-p">Galería Umbral, Bogotá</span></li>
+          <li class="reveal"><span class="cv-y">2023</span><span class="cv-t">Residencia de paisaje</span><span class="cv-p">Casa Páramo, Boyacá</span></li>
+          <li class="reveal"><span class="cv-y">2021</span><span class="cv-t">«Ascenso» — libro de autor</span><span class="cv-p">Ediciones Deriva</span></li>
+        </ul>
+
+        <div class="path-side">
+          <figure class="quote reveal">
+            <blockquote>«Elio entendió el edificio mejor que nuestras propias láminas. Sus fotos son hoy la portada de cada concurso que presentamos.»</blockquote>
+            <figcaption>Marta Oyarzún — Estudio Tejar Arquitectos</figcaption>
+          </figure>
+          <p class="clients-label reveal">Han confiado en mi trabajo</p>
+          <ul class="clients reveal">
+            <li>Tejar Arquitectos</li>
+            <li>Revista Planta</li>
+            <li>Hotel Ceiba Alta</li>
+            <li>Constructora Arrayán</li>
+            <li>Ediciones Deriva</li>
+            <li>Taller Nogal</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6 · CONTACTO ============ -->
+    <section class="contact" id="contacto">
+      <header class="sec-head">
+        <p class="sec-num reveal">(05)</p>
+        <h2 class="contact-title reveal">Hablemos de tu <em>proyecto.</em></h2>
+      </header>
+
+      <div class="contact-grid">
+        <div class="contact-side">
+          <p class="reveal">La forma más rápida es WhatsApp. Si prefieres escribir con calma, usa el formulario: respondo en menos de 48 horas.</p>
+          <a class="btn btn-wa reveal" href="https://wa.me/573000000000?text=Hola%20Elio%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20de%20un%20proyecto." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.06L2 22l5.07-1.53A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.3 14.98l-.3-.19-3 .9.92-2.92-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.4 4.1c-.2 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.03 2.76 1.17 2.95c.14.19 2 3.2 4.95 4.36 2.45.96 2.95.77 3.48.72.53-.05 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34-.29-.14-1.72-.85-1.98-.94-.27-.1-.46-.15-.65.14-.2.29-.75.94-.92 1.14-.17.19-.34.21-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.61-2-.17-.3-.02-.45.13-.6.13-.13.29-.34.43-.5.15-.18.2-.3.3-.5.1-.19.05-.36-.03-.5-.07-.15-.64-1.58-.9-2.16-.22-.52-.46-.53-.65-.54l-.58-.01Z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <ul class="contact-list reveal">
+            <li><span>Correo</span><a href="mailto:hola@eliovarga.example">hola@eliovarga.example</a></li>
+            <li><span>Instagram</span><a href="#">@eliovarga.foto</a></li>
+            <li><span>Estudio</span>Medellín, Colombia</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="fName">Nombre</label>
+            <input type="text" id="fName" name="name" autocomplete="name" required>
+            <p class="field-error" id="fNameError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="fEmail">Correo electrónico</label>
+            <input type="email" id="fEmail" name="email" autocomplete="email" inputmode="email" required>
+            <p class="field-error" id="fEmailError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="fType">Tipo de proyecto</label>
+            <select id="fType" name="type">
+              <option value="arquitectura">Arquitectura e interiorismo</option>
+              <option value="paisaje">Paisaje y territorio</option>
+              <option value="editorial">Editorial y prensa</option>
+              <option value="copias">Copias de autor</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fMsg">Cuéntame el proyecto</label>
+            <textarea id="fMsg" name="message" rows="4" required></textarea>
+            <p class="field-error" id="fMsgError" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn btn-solid">Enviar mensaje
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div class="form-ok" id="formOk" hidden tabindex="-1">
+          <p class="form-ok-title">Mensaje <em>recibido.</em></p>
+          <p>Gracias por escribir. Te respondo en menos de 48 horas con una propuesta.</p>
+          <button type="button" class="btn btn-line" id="formAgain">Enviar otro mensaje</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="foot">
+    <p class="foot-name" aria-hidden="true">Elio Varga</p>
+    <div class="foot-row">
+      <p>© 2026 Elio Varga. Todas las imágenes están protegidas.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/573000000000?text=Hola%20Elio%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20de%20un%20proyecto." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.06L2 22l5.07-1.53A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.3 14.98l-.3-.19-3 .9.92-2.92-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.4 4.1c-.2 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.03 2.76 1.17 2.95c.14.19 2 3.2 4.95 4.36 2.45.96 2.95.77 3.48.72.53-.05 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34-.29-.14-1.72-.85-1.98-.94-.27-.1-.46-.15-.65.14-.2.29-.75.94-.92 1.14-.17.19-.34.21-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.61-2-.17-.3-.02-.45.13-.6.13-.13.29-.34.43-.5.15-.18.2-.3.3-.5.1-.19.05-.36-.03-.5-.07-.15-.64-1.58-.9-2.16-.22-.52-.46-.53-.65-.54l-.58-.01Z"/></svg>
+  </a>
+
+  <!-- ============ VISOR (LIGHTBOX) ============ -->
+  <dialog class="lb" id="lightbox" aria-label="Visor de imágenes">
+    <div class="lb-top">
+      <p class="lb-count" id="lbCount" aria-live="polite">1 / 12</p>
+      <button type="button" class="lb-close" id="lbClose" aria-label="Cerrar visor">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+    </div>
+    <div class="lb-bottom">
+      <button type="button" class="lb-nav" id="lbPrev" aria-label="Imagen anterior">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </button>
+      <p class="lb-cap"><span id="lbTitle"></span><span id="lbMeta"></span></p>
+      <button type="button" class="lb-nav" id="lbNext" aria-label="Imagen siguiente">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Cursor "Ver" sobre la galería (solo ratón) -->
+  <div class="cursor" id="cursor" aria-hidden="true">Ver</div>
+
+  <script src="script.js" defer></script>
+  <script src="../preview-bar.js" data-template="Lumen" data-tier="onepage" defer></script>
+</body>
+</html>

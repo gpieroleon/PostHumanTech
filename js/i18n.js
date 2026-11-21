@@ -212,10 +212,10 @@
       pt: 'Comece com uma base comprovada.'
     },
     'templates.sub': {
-      es: 'Cada plantilla es una estructura profesional que adaptamos por completo a tu marca. Elige la que más se parece a tu negocio y la hacemos tuya.',
-      en: 'Every template is a professional structure that we fully adapt to your brand. Pick the one closest to your business and we make it yours.',
-      it: 'Ogni template è una struttura professionale che adattiamo completamente al tuo brand. Scegli quella più simile al tuo business e la rendiamo tua.',
-      pt: 'Cada template é uma estrutura profissional que adaptamos por completo à sua marca. Escolha a mais parecida com o seu negócio e a tornamos sua.'
+      es: 'Mira cada plantilla funcionando antes de decidir. Elige la que más se parece a tu negocio y la adaptamos por completo a tu marca.',
+      en: 'See every template working before you decide. Pick the one closest to your business and we fully adapt it to your brand.',
+      it: 'Guarda ogni template in funzione prima di decidere. Scegli quello più vicino alla tua attività e lo adattiamo completamente al tuo brand.',
+      pt: 'Veja cada template funcionando antes de decidir. Escolha o mais parecido com o seu negócio e nós o adaptamos por completo à sua marca.'
     },
     'templates.aurora_desc': {
       es: 'Restaurantes, cafés y cocina',
@@ -230,10 +230,10 @@
       pt: 'Consultorias e serviços B2B'
     },
     'templates.lumen_desc': {
-      es: 'Portafolios y fotografía',
-      en: 'Portfolios and photography',
-      it: 'Portfolio e fotografia',
-      pt: 'Portfólios e fotografia'
+      es: 'Portafolios, artistas y fotografía',
+      en: 'Portfolios, artists and photography',
+      it: 'Portfolio, artisti e fotografia',
+      pt: 'Portfólios, artistas e fotografia'
     },
     'templates.pulse_desc': {
       es: 'Fitness, yoga y entrenadores',
@@ -241,11 +241,53 @@
       it: 'Fitness, yoga e personal trainer',
       pt: 'Fitness, yoga e personal trainers'
     },
+    'templates.sonora_desc': {
+      es: 'Cantantes, bandas y artistas',
+      en: 'Singers, bands and artists',
+      it: 'Cantanti, band e artisti',
+      pt: 'Cantores, bandas e artistas'
+    },
+    'templates.strobe_desc': {
+      es: 'DJs y productores',
+      en: 'DJs and producers',
+      it: 'DJ e produttori',
+      pt: 'DJs e produtores'
+    },
+    'templates.orbit_desc': {
+      es: 'Agencias de marketing y growth',
+      en: 'Marketing and growth agencies',
+      it: 'Agenzie di marketing e growth',
+      pt: 'Agências de marketing e growth'
+    },
+    'templates.prisma_desc': {
+      es: 'Estudios creativos y agencias',
+      en: 'Creative studios and agencies',
+      it: 'Studi creativi e agenzie',
+      pt: 'Estúdios criativos e agências'
+    },
+    'templates.atrio_desc': {
+      es: 'Inmobiliarias y agentes',
+      en: 'Real estate agencies and agents',
+      it: 'Agenzie e agenti immobiliari',
+      pt: 'Imobiliárias e corretores'
+    },
+    'templates.perla_desc': {
+      es: 'Tiendas de moda y accesorios',
+      en: 'Fashion and accessories shops',
+      it: 'Negozi di moda e accessori',
+      pt: 'Lojas de moda e acessórios'
+    },
     'templates.choose': {
-      es: 'Elegir plantilla',
-      en: 'Choose template',
-      it: 'Scegli template',
-      pt: 'Escolher template'
+      es: 'Elegir',
+      en: 'Choose',
+      it: 'Scegli',
+      pt: 'Escolher'
+    },
+    'templates.preview': {
+      es: 'Vista previa',
+      en: 'Live preview',
+      it: 'Anteprima',
+      pt: 'Pré-visualização'
     },
 
     /* ---------- Proceso ---------- */
@@ -412,10 +454,196 @@
       pt: 'Preços claros, sem letras miúdas.'
     },
     'pricing.sub': {
-      es: 'Pagos únicos por el proyecto y mantenimiento opcional. El presupuesto final se confirma antes de empezar: nunca habrá sorpresas.',
-      en: 'One-time project payments and optional maintenance. The final budget is confirmed before we start: there will never be surprises.',
-      it: 'Pagamenti unici per il progetto e manutenzione opzionale. Il budget finale viene confermato prima di iniziare: nessuna sorpresa.',
-      pt: 'Pagamentos únicos por projeto e manutenção opcional. O orçamento final é confirmado antes de começar: nunca haverá surpresas.'
+      es: 'Pago único según el tipo de plantilla. El precio se confirma antes de empezar: nunca habrá sorpresas.',
+      en: 'One-time payment depending on the type of template. The price is confirmed before we start: there will never be surprises.',
+      it: 'Pagamento unico in base al tipo di template. Il prezzo viene confermato prima di iniziare: nessuna sorpresa.',
+      pt: 'Pagamento único conforme o tipo de template. O preço é confirmado antes de começar: nunca haverá surpresas.'
+    },
+    'pricing.t1_name': {
+      es: 'Una página · Esencial',
+      en: 'One page · Essential',
+      it: 'Una pagina · Essenziale',
+      pt: 'Uma página · Essencial'
+    },
+    'pricing.t1_for': {
+      es: 'Portafolios, artistas y profesionales',
+      en: 'Portfolios, artists and professionals',
+      it: 'Portfolio, artisti e professionisti',
+      pt: 'Portfólios, artistas e profissionais'
+    },
+    'pricing.t1_note': {
+      es: 'Pago único · entrega en 3–5 días',
+      en: 'One-time payment · delivered in 3–5 days',
+      it: 'Pagamento unico · consegna in 3–5 giorni',
+      pt: 'Pagamento único · entrega em 3–5 dias'
+    },
+    'pricing.t1_f1': {
+      es: 'Una página con hasta 6 secciones',
+      en: 'One page with up to 6 sections',
+      it: 'Una pagina con fino a 6 sezioni',
+      pt: 'Uma página com até 6 seções'
+    },
+    'pricing.t1_f2': {
+      es: 'Tu logo, colores, textos y fotos',
+      en: 'Your logo, colors, copy and photos',
+      it: 'Il tuo logo, colori, testi e foto',
+      pt: 'Seu logo, cores, textos e fotos'
+    },
+    'pricing.t1_f3': {
+      es: 'Botón de WhatsApp y formulario de contacto',
+      en: 'WhatsApp button and contact form',
+      it: 'Pulsante WhatsApp e modulo di contatto',
+      pt: 'Botão de WhatsApp e formulário de contato'
+    },
+    'pricing.t1_f4': {
+      es: '1 ronda de cambios',
+      en: '1 round of changes',
+      it: '1 giro di modifiche',
+      pt: '1 rodada de alterações'
+    },
+    'pricing.t2_name': {
+      es: 'Una página · Premium',
+      en: 'One page · Premium',
+      it: 'Una pagina · Premium',
+      pt: 'Uma página · Premium'
+    },
+    'pricing.t2_for': {
+      es: 'Marcas que quieren impactar',
+      en: 'Brands that want to stand out',
+      it: 'Brand che vogliono colpire',
+      pt: 'Marcas que querem impactar'
+    },
+    'pricing.t2_note': {
+      es: 'Pago único · entrega en 5–7 días',
+      en: 'One-time payment · delivered in 5–7 days',
+      it: 'Pagamento unico · consegna in 5–7 giorni',
+      pt: 'Pagamento único · entrega em 5–7 dias'
+    },
+    'pricing.t2_f1': {
+      es: 'Todo lo de Esencial',
+      en: 'Everything in Essential',
+      it: 'Tutto ciò che include Essenziale',
+      pt: 'Tudo do Essencial'
+    },
+    'pricing.t2_f2': {
+      es: 'Animaciones y efectos avanzados',
+      en: 'Advanced animations and effects',
+      it: 'Animazioni ed effetti avanzati',
+      pt: 'Animações e efeitos avançados'
+    },
+    'pricing.t2_f3': {
+      es: 'Secciones dinámicas: horarios, planes, contadores',
+      en: 'Dynamic sections: schedules, plans, counters',
+      it: 'Sezioni dinamiche: orari, piani, contatori',
+      pt: 'Seções dinâmicas: horários, planos, contadores'
+    },
+    'pricing.t2_f4': {
+      es: '1 ronda de cambios',
+      en: '1 round of changes',
+      it: '1 giro di modifiche',
+      pt: '1 rodada de alterações'
+    },
+    'pricing.t3_name': {
+      es: 'Sitio informativo',
+      en: 'Informational website',
+      it: 'Sito informativo',
+      pt: 'Site informativo'
+    },
+    'pricing.t3_for': {
+      es: 'Negocios y empresas de servicios',
+      en: 'Service businesses and companies',
+      it: 'Attività e aziende di servizi',
+      pt: 'Negócios e empresas de serviços'
+    },
+    'pricing.t3_note': {
+      es: 'Pago único · entrega en 7–10 días',
+      en: 'One-time payment · delivered in 7–10 days',
+      it: 'Pagamento unico · consegna in 7–10 giorni',
+      pt: 'Pagamento único · entrega em 7–10 dias'
+    },
+    'pricing.t3_f1': {
+      es: 'Hasta 4 páginas: inicio, servicios, nosotros y contacto',
+      en: 'Up to 4 pages: home, services, about and contact',
+      it: 'Fino a 4 pagine: home, servizi, chi siamo e contatti',
+      pt: 'Até 4 páginas: início, serviços, sobre e contato'
+    },
+    'pricing.t3_f2': {
+      es: 'Formulario de contacto y botón de WhatsApp',
+      en: 'Contact form and WhatsApp button',
+      it: 'Modulo di contatto e pulsante WhatsApp',
+      pt: 'Formulário de contato e botão de WhatsApp'
+    },
+    'pricing.t3_f3': {
+      es: 'SEO base y analítica configurada',
+      en: 'Core SEO and analytics set up',
+      it: 'SEO di base e analytics configurati',
+      pt: 'SEO básico e analytics configurados'
+    },
+    'pricing.t3_f4': {
+      es: '2 rondas de cambios',
+      en: '2 rounds of changes',
+      it: '2 giri di modifiche',
+      pt: '2 rodadas de alterações'
+    },
+    'pricing.t4_name': {
+      es: 'Catálogo con pedidos',
+      en: 'Catalog with orders',
+      it: 'Catalogo con ordini',
+      pt: 'Catálogo com pedidos'
+    },
+    'pricing.t4_for': {
+      es: 'Restaurantes, tiendas y marcas con productos',
+      en: 'Restaurants, shops and product brands',
+      it: 'Ristoranti, negozi e brand con prodotti',
+      pt: 'Restaurantes, lojas e marcas com produtos'
+    },
+    'pricing.t4_note': {
+      es: 'Pago único · entrega en 7–10 días',
+      en: 'One-time payment · delivered in 7–10 days',
+      it: 'Pagamento unico · consegna in 7–10 giorni',
+      pt: 'Pagamento único · entrega em 7–10 dias'
+    },
+    'pricing.t4_f1': {
+      es: 'Catálogo o menú por categorías',
+      en: 'Catalog or menu by categories',
+      it: 'Catalogo o menù per categorie',
+      pt: 'Catálogo ou cardápio por categorias'
+    },
+    'pricing.t4_f2': {
+      es: 'Carrito con pedido directo a WhatsApp',
+      en: 'Cart with orders sent straight to WhatsApp',
+      it: 'Carrello con ordine diretto su WhatsApp',
+      pt: 'Carrinho com pedido direto no WhatsApp'
+    },
+    'pricing.t4_f3': {
+      es: 'Reservas o citas por WhatsApp',
+      en: 'Bookings or appointments via WhatsApp',
+      it: 'Prenotazioni o appuntamenti via WhatsApp',
+      pt: 'Reservas ou agendamentos pelo WhatsApp'
+    },
+    'pricing.t4_f4': {
+      es: '2 rondas de cambios',
+      en: '2 rounds of changes',
+      it: '2 giri di modifiche',
+      pt: '2 rodadas de alterações'
+    },
+    'pricing.see_example': {
+      es: 'Ver ejemplo',
+      en: 'See example',
+      it: 'Vedi esempio',
+      pt: 'Ver exemplo'
+    },
+    'pricing.domain_a': {
+      es: 'El dominio (tunegocio.com) se paga aparte: desde',
+      en: 'The domain (yourbusiness.com) is paid separately: from',
+      it: 'Il dominio (latuaattivita.com) si paga a parte: da',
+      pt: 'O domínio (seunegocio.com) é pago à parte: desde'
+    },
+    'pricing.domain_b': {
+      es: 'al año. La publicación del sitio está incluida.',
+      en: 'per year. Publishing the site is included.',
+      it: 'all\'anno. La pubblicazione del sito è inclusa.',
+      pt: 'por ano. A publicação do site está incluída.'
     },
     'pricing.p1_name': { es: 'Plantilla Pro', en: 'Template Pro', it: 'Template Pro', pt: 'Template Pro' },
     'pricing.from': { es: 'desde', en: 'from', it: 'da', pt: 'a partir de' },
@@ -457,10 +685,10 @@
     },
     'pricing.popular': { es: 'El más elegido', en: 'Most chosen', it: 'Il più scelto', pt: 'O mais escolhido' },
     'pricing.p2_name': {
-      es: 'Proyecto a medida',
-      en: 'Custom project',
-      it: 'Progetto su misura',
-      pt: 'Projeto sob medida'
+      es: 'Tienda en línea o proyecto a medida',
+      en: 'Online store or custom project',
+      it: 'Negozio online o progetto su misura',
+      pt: 'Loja online ou projeto sob medida'
     },
     'pricing.p2_note': {
       es: 'Presupuesto cerrado según alcance · 4–8 semanas',
@@ -570,10 +798,10 @@
       pt: 'Quanto tempo leva o meu projeto?'
     },
     'faq.a2': {
-      es: 'Una web basada en plantilla está lista en 7–10 días una vez tenemos tu contenido. Un proyecto a medida suele tomar entre 4 y 8 semanas según la complejidad y las integraciones.',
-      en: 'A template-based website is ready in 7–10 days once we have your content. A custom project usually takes between 4 and 8 weeks depending on complexity and integrations.',
-      it: 'Un sito basato su template è pronto in 7–10 giorni una volta ricevuti i contenuti. Un progetto su misura richiede in genere dalle 4 alle 8 settimane a seconda della complessità e delle integrazioni.',
-      pt: 'Um site baseado em template fica pronto em 7–10 dias depois de recebermos seu conteúdo. Um projeto sob medida geralmente leva de 4 a 8 semanas, dependendo da complexidade e das integrações.'
+      es: 'Una página queda lista en 3–7 días y un sitio informativo o un catálogo en 7–10 días, una vez tenemos tu contenido. Un proyecto a medida suele tomar entre 4 y 8 semanas según la complejidad y las integraciones.',
+      en: 'A one-page site is ready in 3–7 days and an informational site or catalog in 7–10 days, once we have your content. A custom project usually takes between 4 and 8 weeks depending on complexity and integrations.',
+      it: 'Un sito di una pagina è pronto in 3–7 giorni e un sito informativo o un catalogo in 7–10 giorni, una volta ricevuti i contenuti. Un progetto su misura richiede in genere dalle 4 alle 8 settimane a seconda della complessità e delle integrazioni.',
+      pt: 'Um site de uma página fica pronto em 3–7 dias e um site informativo ou catálogo em 7–10 dias, depois de recebermos seu conteúdo. Um projeto sob medida geralmente leva de 4 a 8 semanas, dependendo da complexidade e das integrações.'
     },
     'faq.q3': {
       es: '¿Necesito tener dominio y hosting?',
@@ -582,10 +810,10 @@
       pt: 'Preciso ter domínio e hospedagem?'
     },
     'faq.a3': {
-      es: 'No es obligatorio. Podemos trabajar con tu dominio y hosting actuales, o gestionarlo todo nosotros: registro del dominio, hosting optimizado, certificado SSL y correo profesional.',
-      en: 'It is not required. We can work with your current domain and hosting, or manage everything for you: domain registration, optimized hosting, SSL certificate and professional email.',
-      it: 'Non è obbligatorio. Possiamo lavorare con il tuo dominio e hosting attuali, oppure gestire tutto noi: registrazione del dominio, hosting ottimizzato, certificato SSL e email professionale.',
-      pt: 'Não é obrigatório. Podemos trabalhar com seu domínio e hospedagem atuais, ou gerenciar tudo para você: registro do domínio, hospedagem otimizada, certificado SSL e e-mail profissional.'
+      es: 'No es obligatorio. Podemos trabajar con tu dominio actual o registrarlo por ti. El dominio se paga aparte del precio de la web, una vez al año, y te decimos el valor antes de empezar. La publicación del sitio y el certificado SSL están incluidos.',
+      en: 'It is not required. We can work with your current domain or register one for you. The domain is paid separately from the website price, once a year, and we tell you the cost before we start. Publishing the site and the SSL certificate are included.',
+      it: 'Non è obbligatorio. Possiamo lavorare con il tuo dominio attuale o registrarlo per te. Il dominio si paga a parte rispetto al prezzo del sito, una volta all\'anno, e ti comunichiamo il costo prima di iniziare. La pubblicazione del sito e il certificato SSL sono inclusi.',
+      pt: 'Não é obrigatório. Podemos trabalhar com o seu domínio atual ou registrá-lo para você. O domínio é pago à parte do preço do site, uma vez por ano, e informamos o valor antes de começar. A publicação do site e o certificado SSL estão incluídos.'
     },
     'faq.q4': {
       es: '¿Podré actualizar el contenido yo mismo?',
@@ -667,9 +895,9 @@
     'form.service_unknown': { es: 'Todavía no lo sé', en: 'Not sure yet', it: 'Non lo so ancora', pt: 'Ainda não sei' },
     'form.budget': { es: 'Presupuesto aproximado', en: 'Approximate budget', it: 'Budget approssimativo', pt: 'Orçamento aproximado' },
     'form.budget_any': { es: 'Prefiero no decirlo', en: 'I prefer not to say', it: 'Preferisco non dirlo', pt: 'Prefiro não dizer' },
-    'form.budget_1': { es: 'Menos de $1.000', en: 'Under $1,000', it: 'Meno di $1.000', pt: 'Menos de $1.000' },
-    'form.budget_2': { es: '$1.000 – $3.000', en: '$1,000 – $3,000', it: '$1.000 – $3.000', pt: '$1.000 – $3.000' },
-    'form.budget_3': { es: 'Más de $3.000', en: 'Over $3,000', it: 'Più di $3.000', pt: 'Mais de $3.000' },
+    'form.budget_1': { es: 'Menos de {lo}', en: 'Under {lo}', it: 'Meno di {lo}', pt: 'Menos de {lo}' },
+    'form.budget_2': { es: '{lo} – {hi}', en: '{lo} – {hi}', it: '{lo} – {hi}', pt: '{lo} – {hi}' },
+    'form.budget_3': { es: 'Más de {hi}', en: 'Over {hi}', it: 'Più di {hi}', pt: 'Mais de {hi}' },
     'form.message': { es: 'Cuéntanos tu proyecto', en: 'Tell us about your project', it: 'Raccontaci il tuo progetto', pt: 'Conte-nos sobre o seu projeto' },
     'form.template_prefix': {
       es: 'Me interesa la plantilla',

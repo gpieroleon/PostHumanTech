@@ -215,23 +215,35 @@
   var serviceSelect = document.getElementById('fService');
   var msgInput = document.getElementById('fMsg');
 
+  function chooseTemplate(tpl, scroll) {
+    if (serviceSelect) serviceSelect.value = 'template';
+
+    if (tpl && msgInput && msgInput.value.indexOf(tpl) === -1) {
+      var prefix = I18n
+        ? I18n.t('form.template_prefix')
+        : 'Me interesa la plantilla';
+      msgInput.value = prefix + ' ' + tpl + '. ' + msgInput.value;
+    }
+
+    if (scroll) scrollToTarget('#contacto');
+    var nameInput = document.getElementById('fName');
+    if (nameInput && msgInput && !msgInput.value) nameInput.focus({ preventScroll: true });
+  }
+
   document.querySelectorAll('.tpl-choose').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var tpl = btn.getAttribute('data-template');
-      if (serviceSelect) serviceSelect.value = 'template';
-
-      if (tpl && msgInput && msgInput.value.indexOf(tpl) === -1) {
-        var prefix = I18n
-          ? I18n.t('form.template_prefix')
-          : 'Me interesa la plantilla';
-        msgInput.value = prefix + ' ' + tpl + '. ' + msgInput.value;
-      }
-
-      scrollToTarget('#contacto');
-      var nameInput = document.getElementById('fName');
-      if (nameInput && !msgInput.value) nameInput.focus({ preventScroll: true });
+      chooseTemplate(btn.getAttribute('data-template'), true);
     });
   });
+
+  /* Llegada desde la vista previa de una plantilla: ?plantilla=Aurora#contacto */
+  var fromPreview = /[?&]plantilla=([^&#]+)/.exec(window.location.search);
+  if (fromPreview) {
+    var previewName = '';
+    try { previewName = decodeURIComponent(fromPreview[1]); } catch (e) { /* URL mal formada */ }
+    previewName = previewName.replace(/[^A-Za-z0-9 \-]/g, '').slice(0, 30);
+    if (previewName) chooseTemplate(previewName, false);
+  }
 
   /* ---------- FAQ: cerrar los demás al abrir uno ---------- */
   var faqItems = document.querySelectorAll('.faq-item');

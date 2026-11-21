@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/vendor/lenis.min.js" defer></script>
   <script src="js/i18n.js" defer></script>
+  <script src="js/pricing.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -28,7 +29,7 @@
   <header class="navbar" id="navbar" data-header data-scrolled="false">
     <div class="container nav-inner">
       <a href="#inicio" class="nav-logo" aria-label="Post Human Technologies">
-        <img src="assets/logo-navbar.png" alt="" width="724" height="382">
+        <img src="assets/logo-navbar.png" alt="" width="836" height="241">
       </a>
       <nav class="nav-links" aria-label="Navegación principal" data-i18n-attr="aria-label: nav.main">
         <a href="#servicios" class="nav-link" data-i18n="nav.services">Servicios</a>
@@ -197,7 +198,7 @@
               <li data-i18n="services.t1_f5">Formulario de contacto y mapa</li>
               <li data-i18n="services.t1_f6">Publicación en tu dominio, listo para operar</li>
             </ul>
-            <p class="path-price"><span data-i18n="services.from">desde</span> <strong>$490</strong></p>
+            <p class="path-price"><span data-i18n="services.from">desde</span> <strong data-price="onepage">$149</strong> <span class="price-cur" data-price-code>USD</span></p>
             <a href="#plantillas" class="btn btn-ghost path-btn" data-i18n="services.t1_cta">Ver plantillas</a>
           </article>
 
@@ -218,7 +219,7 @@
               <li data-i18n="services.t2_f5">CMS, pasarelas de pago, reservas o CRM integrados</li>
               <li data-i18n="services.t2_f6">SEO avanzado, analítica y soporte prioritario</li>
             </ul>
-            <p class="path-price"><span data-i18n="services.from">desde</span> <strong>$1.900</strong></p>
+            <p class="path-price"><span data-i18n="services.from">desde</span> <strong data-price="custom">$500</strong> <span class="price-cur" data-price-code>USD</span></p>
             <a href="#contacto" class="btn btn-accent path-btn" data-i18n="services.t2_cta">Solicitar propuesta</a>
           </article>
         </div>
@@ -238,60 +239,172 @@
         <div class="tpl-grid">
 
           <article class="tpl-card reveal" data-delay="1">
-            <div class="tpl-preview tpl-aurora" aria-hidden="true">
-              <div class="tpl-chrome"><i></i><i></i><i></i></div>
-              <div class="tpl-body">
-                <div class="tpl-hero"><b></b><b class="short"></b><u></u></div>
-                <div class="tpl-row"><s></s><s></s><s></s></div>
-              </div>
-            </div>
+            <a class="tpl-preview tpl-shot" href="plantillas/lumen/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/lumen.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
             <div class="tpl-info">
-              <h3>Aurora</h3>
-              <p data-i18n="templates.aurora_desc">Restaurantes, cafés y cocina</p>
-              <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Aurora" data-i18n="templates.choose">Elegir plantilla</button>
+              <span class="tpl-tier" data-i18n="pricing.t1_name">Una página · Esencial</span>
+              <h3>Lumen</h3>
+              <p data-i18n="templates.lumen_desc">Portafolios, artistas y fotografía</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="onepage">$149</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/lumen/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Lumen</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Lumen"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Lumen</span></button>
+              </div>
             </div>
           </article>
 
           <article class="tpl-card reveal" data-delay="2">
-            <div class="tpl-preview tpl-vertex" aria-hidden="true">
-              <div class="tpl-chrome"><i></i><i></i><i></i></div>
-              <div class="tpl-body">
-                <div class="tpl-split"><b></b><b class="short"></b><div><s></s><s></s><s></s></div></div>
-              </div>
-            </div>
+            <a class="tpl-preview tpl-shot" href="plantillas/sonora/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/sonora.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
             <div class="tpl-info">
-              <h3>Vertex</h3>
-              <p data-i18n="templates.vertex_desc">Consultoras y servicios B2B</p>
-              <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Vertex" data-i18n="templates.choose">Elegir plantilla</button>
+              <span class="tpl-tier" data-i18n="pricing.t1_name">Una página · Esencial</span>
+              <h3>Sonora</h3>
+              <p data-i18n="templates.sonora_desc">Cantantes, bandas y artistas</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="onepage">$149</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/sonora/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Sonora</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Sonora"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Sonora</span></button>
+              </div>
             </div>
           </article>
 
           <article class="tpl-card reveal" data-delay="3">
-            <div class="tpl-preview tpl-lumen" aria-hidden="true">
-              <div class="tpl-chrome"><i></i><i></i><i></i></div>
-              <div class="tpl-body">
-                <div class="tpl-masonry"><s></s><s></s><s></s><s></s><s></s><s></s></div>
-              </div>
-            </div>
+            <a class="tpl-preview tpl-shot" href="plantillas/pulse/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/pulse.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
             <div class="tpl-info">
-              <h3>Lumen</h3>
-              <p data-i18n="templates.lumen_desc">Portafolios y fotografía</p>
-              <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Lumen" data-i18n="templates.choose">Elegir plantilla</button>
+              <span class="tpl-tier" data-i18n="pricing.t2_name">Una página · Premium</span>
+              <h3>Pulse</h3>
+              <p data-i18n="templates.pulse_desc">Fitness, yoga y entrenadores</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="premium">$199</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/pulse/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Pulse</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Pulse"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Pulse</span></button>
+              </div>
             </div>
           </article>
 
           <article class="tpl-card reveal" data-delay="4">
-            <div class="tpl-preview tpl-pulse" aria-hidden="true">
-              <div class="tpl-chrome"><i></i><i></i><i></i></div>
-              <div class="tpl-body">
-                <div class="tpl-hero"><b></b><b class="short"></b><u></u></div>
-                <div class="tpl-row tpl-row-pill"><s></s><s></s><s></s><s></s></div>
+            <a class="tpl-preview tpl-shot" href="plantillas/strobe/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/strobe.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
+            <div class="tpl-info">
+              <span class="tpl-tier" data-i18n="pricing.t2_name">Una página · Premium</span>
+              <h3>Strobe</h3>
+              <p data-i18n="templates.strobe_desc">DJs y productores</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="premium">$199</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/strobe/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Strobe</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Strobe"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Strobe</span></button>
               </div>
             </div>
+          </article>
+
+          <article class="tpl-card reveal" data-delay="1">
+            <a class="tpl-preview tpl-shot" href="plantillas/orbit/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/orbit.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
             <div class="tpl-info">
-              <h3>Pulse</h3>
-              <p data-i18n="templates.pulse_desc">Fitness, yoga y entrenadores</p>
-              <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Pulse" data-i18n="templates.choose">Elegir plantilla</button>
+              <span class="tpl-tier" data-i18n="pricing.t2_name">Una página · Premium</span>
+              <h3>Orbit</h3>
+              <p data-i18n="templates.orbit_desc">Agencias de marketing y growth</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="premium">$199</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/orbit/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Orbit</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Orbit"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Orbit</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tpl-card reveal" data-delay="2">
+            <a class="tpl-preview tpl-shot" href="plantillas/prisma/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/prisma.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
+            <div class="tpl-info">
+              <span class="tpl-tier" data-i18n="pricing.t2_name">Una página · Premium</span>
+              <h3>Prisma</h3>
+              <p data-i18n="templates.prisma_desc">Estudios creativos y agencias</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="premium">$199</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/prisma/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Prisma</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Prisma"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Prisma</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tpl-card reveal" data-delay="3">
+            <a class="tpl-preview tpl-shot" href="plantillas/vertex/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/vertex.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
+            <div class="tpl-info">
+              <span class="tpl-tier" data-i18n="pricing.t3_name">Sitio informativo</span>
+              <h3>Vertex</h3>
+              <p data-i18n="templates.vertex_desc">Consultoras y servicios B2B</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="site">$300</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/vertex/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Vertex</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Vertex"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Vertex</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tpl-card reveal" data-delay="4">
+            <a class="tpl-preview tpl-shot" href="plantillas/aurora/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/aurora.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
+            <div class="tpl-info">
+              <span class="tpl-tier" data-i18n="pricing.t4_name">Catálogo con pedidos</span>
+              <h3>Aurora</h3>
+              <p data-i18n="templates.aurora_desc">Restaurantes, cafés y cocina</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="catalog">$390</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/aurora/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Aurora</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Aurora"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Aurora</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tpl-card reveal" data-delay="1">
+            <a class="tpl-preview tpl-shot" href="plantillas/atrio/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/atrio.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
+            <div class="tpl-info">
+              <span class="tpl-tier" data-i18n="pricing.t4_name">Catálogo con pedidos</span>
+              <h3>Atrio</h3>
+              <p data-i18n="templates.atrio_desc">Inmobiliarias y agentes</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="catalog">$390</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/atrio/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Atrio</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Atrio"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Atrio</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tpl-card reveal" data-delay="2">
+            <a class="tpl-preview tpl-shot" href="plantillas/perla/" tabindex="-1" aria-hidden="true">
+              <img src="assets/plantillas/perla.webp" alt="" width="800" height="500" loading="lazy">
+              <span class="tpl-shot-cta" data-i18n="templates.preview">Vista previa</span>
+            </a>
+            <div class="tpl-info">
+              <span class="tpl-tier" data-i18n="pricing.t4_name">Catálogo con pedidos</span>
+              <h3>Perla</h3>
+              <p data-i18n="templates.perla_desc">Tiendas de moda y accesorios</p>
+              <p class="tpl-price"><span data-i18n="pricing.from">desde</span> <strong data-price="catalog">$390</strong> <span class="price-cur" data-price-code>USD</span></p>
+              <div class="tpl-actions">
+                <a class="btn btn-accent btn-sm" href="plantillas/perla/"><span data-i18n="templates.preview">Vista previa</span><span class="sr-only"> — Perla</span></a>
+                <button type="button" class="btn btn-ghost btn-sm tpl-choose" data-template="Perla"><span data-i18n="templates.choose">Elegir</span><span class="sr-only"> Perla</span></button>
+              </div>
             </div>
           </article>
 
@@ -421,24 +534,69 @@
             Pagos únicos por el proyecto y mantenimiento opcional. El presupuesto final se confirma antes de empezar: nunca habrá sorpresas.
           </p>
         </div>
-        <div class="price-grid">
+        <div class="price-grid price-grid-4">
+
           <article class="price-card reveal">
-            <h3 data-i18n="pricing.p1_name">Plantilla Pro</h3>
-            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong>$490</strong></p>
-            <p class="price-note" data-i18n="pricing.p1_note">Pago único · entrega en 7–10 días</p>
+            <h3 data-i18n="pricing.t1_name">Una página · Esencial</h3>
+            <p class="price-for" data-i18n="pricing.t1_for">Portafolios, artistas y profesionales</p>
+            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong data-price="onepage">$149</strong><span class="price-cur" data-price-code>USD</span></p>
+            <p class="price-note" data-i18n="pricing.t1_note">Pago único · entrega en 3–5 días</p>
             <ul class="path-list">
-              <li data-i18n="pricing.p1_f1">Todo lo incluido en el camino de plantilla</li>
-              <li data-i18n="pricing.p1_f2">Hasta 6 secciones personalizadas</li>
-              <li data-i18n="pricing.p1_f3">1 ronda de revisiones de contenido</li>
-              <li data-i18n="pricing.p1_f4">Capacitación para editar tu contenido</li>
+              <li data-i18n="pricing.t1_f1">Una página con hasta 6 secciones</li>
+              <li data-i18n="pricing.t1_f2">Tu logo, colores, textos y fotos</li>
+              <li data-i18n="pricing.t1_f3">Botón de WhatsApp y formulario de contacto</li>
+              <li data-i18n="pricing.t1_f4">1 ronda de cambios</li>
             </ul>
-            <button type="button" class="btn btn-ghost price-btn tpl-choose" data-template="" data-i18n="pricing.p1_cta">Quiero una plantilla</button>
+            <a href="plantillas/lumen/" class="btn btn-ghost price-btn"><span><span data-i18n="pricing.see_example">Ver ejemplo</span>: Lumen</span></a>
           </article>
 
-          <article class="price-card price-card-featured reveal" data-delay="1">
-            <span class="path-badge path-badge-accent" data-i18n="pricing.popular">El más elegido</span>
-            <h3 data-i18n="pricing.p2_name">Proyecto a medida</h3>
-            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong>$1.900</strong></p>
+          <article class="price-card reveal" data-delay="1">
+            <h3 data-i18n="pricing.t2_name">Una página · Premium</h3>
+            <p class="price-for" data-i18n="pricing.t2_for">Marcas que quieren impactar</p>
+            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong data-price="premium">$199</strong><span class="price-cur" data-price-code>USD</span></p>
+            <p class="price-note" data-i18n="pricing.t2_note">Pago único · entrega en 5–7 días</p>
+            <ul class="path-list">
+              <li data-i18n="pricing.t2_f1">Todo lo de Esencial</li>
+              <li data-i18n="pricing.t2_f2">Animaciones y efectos avanzados</li>
+              <li data-i18n="pricing.t2_f3">Secciones dinámicas: horarios, planes, contadores</li>
+              <li data-i18n="pricing.t2_f4">1 ronda de cambios</li>
+            </ul>
+            <a href="plantillas/pulse/" class="btn btn-ghost price-btn"><span><span data-i18n="pricing.see_example">Ver ejemplo</span>: Pulse</span></a>
+          </article>
+
+          <article class="price-card reveal" data-delay="2">
+            <h3 data-i18n="pricing.t3_name">Sitio informativo</h3>
+            <p class="price-for" data-i18n="pricing.t3_for">Negocios y empresas de servicios</p>
+            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong data-price="site">$300</strong><span class="price-cur" data-price-code>USD</span></p>
+            <p class="price-note" data-i18n="pricing.t3_note">Pago único · entrega en 7–10 días</p>
+            <ul class="path-list">
+              <li data-i18n="pricing.t3_f1">Hasta 4 páginas: inicio, servicios, nosotros y contacto</li>
+              <li data-i18n="pricing.t3_f2">Formulario de contacto y botón de WhatsApp</li>
+              <li data-i18n="pricing.t3_f3">SEO base y analítica configurada</li>
+              <li data-i18n="pricing.t3_f4">2 rondas de cambios</li>
+            </ul>
+            <a href="plantillas/vertex/" class="btn btn-ghost price-btn"><span><span data-i18n="pricing.see_example">Ver ejemplo</span>: Vertex</span></a>
+          </article>
+
+          <article class="price-card reveal" data-delay="3">
+            <h3 data-i18n="pricing.t4_name">Catálogo con pedidos</h3>
+            <p class="price-for" data-i18n="pricing.t4_for">Restaurantes, tiendas y marcas con productos</p>
+            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong data-price="catalog">$390</strong><span class="price-cur" data-price-code>USD</span></p>
+            <p class="price-note" data-i18n="pricing.t4_note">Pago único · entrega en 7–10 días</p>
+            <ul class="path-list">
+              <li data-i18n="pricing.t4_f1">Catálogo o menú por categorías</li>
+              <li data-i18n="pricing.t4_f2">Carrito con pedido directo a WhatsApp</li>
+              <li data-i18n="pricing.t4_f3">Reservas o citas por WhatsApp</li>
+              <li data-i18n="pricing.t4_f4">2 rondas de cambios</li>
+            </ul>
+            <a href="plantillas/aurora/" class="btn btn-ghost price-btn"><span><span data-i18n="pricing.see_example">Ver ejemplo</span>: Aurora</span></a>
+          </article>
+        </div>
+
+        <div class="price-grid price-grid-2">
+          <article class="price-card price-card-featured reveal">
+            <h3 data-i18n="pricing.p2_name">Tienda en línea o proyecto a medida</h3>
+            <p class="price-tag"><span class="price-from" data-i18n="pricing.from">desde</span> <strong data-price="custom">$500</strong><span class="price-cur" data-price-code>USD</span></p>
             <p class="price-note" data-i18n="pricing.p2_note">Presupuesto cerrado según alcance · 4–8 semanas</p>
             <ul class="path-list">
               <li data-i18n="pricing.p2_f1">Estrategia, UX/UI y desarrollo exclusivo</li>
@@ -450,9 +608,9 @@
             <a href="#contacto" class="btn btn-accent price-btn" data-i18n="pricing.p2_cta">Solicitar propuesta</a>
           </article>
 
-          <article class="price-card reveal" data-delay="2">
+          <article class="price-card reveal" data-delay="1">
             <h3 data-i18n="pricing.p3_name">Mantenimiento</h3>
-            <p class="price-tag"><strong>$49</strong><span class="price-period" data-i18n="pricing.per_month">/mes</span></p>
+            <p class="price-tag"><strong data-price="maintenance">$49</strong><span class="price-cur" data-price-code>USD</span><span class="price-period" data-i18n="pricing.per_month">/mes</span></p>
             <p class="price-note" data-i18n="pricing.p3_note">Opcional · cancela cuando quieras</p>
             <ul class="path-list">
               <li data-i18n="pricing.p3_f1">Actualizaciones y copias de seguridad</li>
@@ -463,6 +621,7 @@
             <a href="#contacto" class="btn btn-ghost price-btn" data-i18n="pricing.p3_cta">Añadir a mi proyecto</a>
           </article>
         </div>
+        <p class="price-domain reveal"><span data-i18n="pricing.domain_a">El dominio (tunegocio.com) se paga aparte: desde</span> <strong data-price="domain">$15</strong> <span data-price-code>USD</span> <span data-i18n="pricing.domain_b">al año. La publicación del sitio está incluida.</span></p>
       </div>
     </section>
 
@@ -552,11 +711,12 @@
               </div>
               <div class="field">
                 <label for="fBudget" data-i18n="form.budget">Presupuesto aproximado</label>
+                <input type="hidden" id="fCurrency" name="currency" value="USD">
                 <select id="fBudget" name="budget">
                   <option value="" data-i18n="form.budget_any">Prefiero no decirlo</option>
-                  <option value="<1000" data-i18n="form.budget_1">Menos de $1.000</option>
-                  <option value="1000-3000" data-i18n="form.budget_2">$1.000 – $3.000</option>
-                  <option value=">3000" data-i18n="form.budget_3">Más de $3.000</option>
+                  <option value="low" data-budget data-i18n="form.budget_1">Menos de $1.000</option>
+                  <option value="mid" data-budget data-i18n="form.budget_2">$1.000 – $3.000</option>
+                  <option value="high" data-budget data-i18n="form.budget_3">Más de $3.000</option>
                 </select>
               </div>
             </div>
@@ -587,7 +747,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/logo-horizontal.png" alt="Post Human Technologies" width="724" height="382" data-i18n-attr="alt: footer.logo_alt">
+        <img src="assets/logo-horizontal.png" alt="Post Human Technologies" width="738" height="397" data-i18n-attr="alt: footer.logo_alt">
         <p data-i18n="footer.tagline">Desarrollo web de alto nivel para negocios que quieren destacar.</p>
       </div>
       <nav class="footer-col" aria-label="Navegación del pie" data-i18n-attr="aria-label: footer.nav">

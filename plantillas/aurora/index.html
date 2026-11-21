@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brasa Aurora — Cocina de brasa en Laureles, Medellín</title>
+  <meta name="description" content="Brasa Aurora: cocina de leña y mercado en Laureles. Mira la carta, arma tu pedido y envíalo por WhatsApp, o reserva tu mesa en un minuto.">
+  <meta name="theme-color" content="#120d0a">
+  <meta property="og:title" content="Brasa Aurora — Cocina de brasa">
+  <meta property="og:description" content="Fuego lento, mesa larga. Pide por WhatsApp o reserva tu mesa.">
+  <meta property="og:image" content="img/hero-plato.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ff5b2e'/%3E%3Cpath d='M32 12c2 9 12 12 12 24a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 1-6 0-12 3-18z' fill='%23120d0a'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-plato.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#carta">Saltar a la carta</a>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="nav" data-nav>
+    <div class="wrap nav-in">
+      <a class="brand" href="#inicio" aria-label="Brasa Aurora, inicio">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="currentColor"/><path d="M32 12c2 9 12 12 12 24a12 12 0 0 1-24 0c0-5 3-8 5-11 1 4 3 5 4 5 1-6 0-12 3-18z" fill="var(--ink)"/></svg>
+        <span>Brasa <em>Aurora</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#carta">Carta</a>
+        <a href="#historia">Historia</a>
+        <a href="#galeria">Galería</a>
+        <a href="#visitanos">Visítanos</a>
+      </nav>
+      <a class="btn btn-line nav-cta" href="#reservas">Reservar mesa</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-media" data-parallax>
+        <img src="img/hero-plato.webp" alt="Plato de lomo a la brasa con huevo y tomates asados, servido en plato blanco" width="1500" height="977" fetchpriority="high">
+      </div>
+      <div class="wrap hero-in">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Cocina de brasa · Laureles, Medellín</p>
+        <h1 class="hero-title">
+          <span class="line"><span>Fuego lento,</span></span>
+          <span class="line"><span><em>mesa larga.</em></span></span>
+        </h1>
+        <p class="hero-sub">Carnes, pesca y verduras de mercado cocinadas a la leña, sin afán. Pide desde la carta por WhatsApp o reserva tu mesa en un minuto.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ember" href="#carta">Ver la carta
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-line" href="#reservas">Reservar mesa</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>12 h</strong><span>de cocción lenta en nuestro asado de tira</span></li>
+          <li><strong>100%</strong><span>leña de guayabo y carbón vegetal</span></li>
+          <li><strong>4,9 ★</strong><span>promedio de nuestros comensales</span></li>
+        </ul>
+      </div>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circ" textLength="486" lengthAdjust="spacing">ABIERTO HOY · 12 M – 11 PM · PIDE POR WHATSAPP · </textPath></text>
+        </svg>
+        <span class="stamp-core">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 2c1 5 6 6.500 6 13a6 6 0 0 1-12 0c0-2.600 1.500-4.200 2.500-5.800.5 2 1.500 2.800 2 2.800.5-3.200 0-6.500 1.500-10z"/></svg>
+        </span>
+      </div>
+    </section>
+
+    <!-- ============ CINTA DE PLATOS ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Asado de tira 12 horas</span><i>✦</i><span>Ceviche de mercado</span><i>✦</i><span>Pulpo a la leña</span><i>✦</i><span>Arepa de chócolo y quesillo</span><i>✦</i><span>Milhoja de cacao</span><i>✦</i><span>Old fashioned de panela</span><i>✦</i>
+        <span>Asado de tira 12 horas</span><i>✦</i><span>Ceviche de mercado</span><i>✦</i><span>Pulpo a la leña</span><i>✦</i><span>Arepa de chócolo y quesillo</span><i>✦</i><span>Milhoja de cacao</span><i>✦</i><span>Old fashioned de panela</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ DESTACADOS ============ -->
+    <section class="section featured">
+      <div class="wrap">
+        <header class="head reveal">
+          <p class="eyebrow">Los de siempre</p>
+          <h2>Tres platos que <em>nunca</em> salen de la carta.</h2>
+        </header>
+        <div class="feat-grid">
+          <article class="feat reveal" data-dish="ceviche-mercado">
+            <div class="feat-img"><img src="img/plato-ceviche.webp" alt="Ceviche de pesca del día con cebolla morada, limón y ají dulce" width="900" height="900" loading="lazy"></div>
+            <div class="feat-body">
+              <span class="feat-n">01</span>
+              <h3>Ceviche de mercado</h3>
+              <p>Pesca del día, leche de tigre de maracuyá, cebolla morada y ají dulce.</p>
+              <div class="feat-foot"><span class="price" data-price-of="ceviche-mercado"></span><button class="btn btn-add" type="button" data-add="ceviche-mercado">Agregar</button></div>
+            </div>
+          </article>
+          <article class="feat reveal" data-dish="lomo-brasa" style="--d:.08s">
+            <div class="feat-img"><img src="img/plato-lomo.webp" alt="Lomo a la brasa con brócoli asado y reducción de vino" width="900" height="900" loading="lazy"></div>
+            <div class="feat-body">
+              <span class="feat-n">02</span>
+              <h3>Lomo a la brasa</h3>
+              <p>350 g de lomo viche madurado, brócoli quemado y reducción de vino tinto.</p>
+              <div class="feat-foot"><span class="price" data-price-of="lomo-brasa"></span><button class="btn btn-add" type="button" data-add="lomo-brasa">Agregar</button></div>
+            </div>
+          </article>
+          <article class="feat reveal" data-dish="milhoja-cacao" style="--d:.16s">
+            <div class="feat-img"><img src="img/plato-postre.webp" alt="Milhoja de cacao con crema de café servida en plato blanco" width="900" height="900" loading="lazy"></div>
+            <div class="feat-body">
+              <span class="feat-n">03</span>
+              <h3>Milhoja de cacao</h3>
+              <p>Capas de bizcocho de cacao de Tumaco, crema de café y polvo de canela.</p>
+              <div class="feat-foot"><span class="price" data-price-of="milhoja-cacao"></span><button class="btn btn-add" type="button" data-add="milhoja-cacao">Agregar</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARTA (los platos se editan en script.js → MENU) ============ -->
+    <section class="section carta" id="carta">
+      <div class="wrap">
+        <header class="head head-row reveal">
+          <div>
+            <p class="eyebrow">La carta</p>
+            <h2>Arma tu pedido y envíalo por <em>WhatsApp.</em></h2>
+          </div>
+          <p class="head-note">Toca <b>+</b> en lo que se te antoje. Al final revisas el pedido y lo mandas con un solo toque: te confirmamos en minutos.</p>
+        </header>
+
+        <div class="tabs-wrap">
+          <div class="tabs" role="tablist" aria-label="Categorías de la carta" data-tabs></div>
+        </div>
+
+        <div class="menu" data-menu aria-live="polite"></div>
+
+        <p class="menu-foot">Precios en pesos colombianos, impuestos incluidos. <span class="tag tag-veg">V</span> vegetariano · <span class="tag tag-hot">Picante</span> · Cuéntanos de alergias en tu pedido.</p>
+      </div>
+    </section>
+
+    <!-- ============ HISTORIA ============ -->
+    <section class="section historia" id="historia">
+      <div class="wrap historia-in">
+        <div class="historia-photos">
+          <figure class="ph ph-a reveal"><img src="img/historia-fuego.webp" alt="Sartén de hierro sobre brasas de leña encendidas" width="900" height="1200" loading="lazy"></figure>
+          <figure class="ph ph-b reveal" style="--d:.12s"><img src="img/historia-salon.webp" alt="Mesa servida junto a un muro de ladrillo en el salón del restaurante" width="900" height="1200" loading="lazy"></figure>
+        </div>
+        <div class="historia-text">
+          <p class="eyebrow reveal">Nuestra historia</p>
+          <h2 class="reveal">Empezó con un fogón prestado y una <em>mesa para doce.</em></h2>
+          <p class="reveal">En 2019 encendimos la primera leña en el patio de una casa vieja de Laureles. Cocinábamos un solo corte, lo servíamos al centro y la gente compartía con quien le tocara al lado. La mesa creció, el fuego no ha cambiado.</p>
+          <p class="reveal">Hoy trabajamos con ganaderos de Antioquia, pescadores del Pacífico y la plaza de La América. Lo que llega en la mañana define la carta de la noche.</p>
+          <ul class="stats reveal">
+            <li><strong data-count="2019">2019</strong><span>año en que prendimos el primer fuego</span></li>
+            <li><strong data-count="14">14</strong><span>productores locales en nuestra despensa</span></li>
+            <li><strong data-count="64">64</strong><span>puestos entre salón y patio</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section galeria" id="galeria">
+      <div class="wrap">
+        <header class="head head-row reveal">
+          <div>
+            <p class="eyebrow">Galería</p>
+            <h2>La casa, <em>de cerca.</em></h2>
+          </div>
+          <p class="head-note gal-hint">Desliza para ver más →</p>
+        </header>
+      </div>
+      <div class="gal" tabindex="0" aria-label="Galería de fotos, desplázate horizontalmente">
+        <figure class="g g-wide"><img src="img/galeria-salon.webp" alt="Salón con lámparas colgantes y sillas azules" width="1400" height="950" loading="lazy"><figcaption>El salón</figcaption></figure>
+        <figure class="g g-tall"><img src="img/galeria-trago.webp" alt="Cóctel rojo con hielo, hierbabuena y piña" width="900" height="1200" loading="lazy"><figcaption>Lulo &amp; ají</figcaption></figure>
+        <figure class="g"><img src="img/galeria-coctel.webp" alt="Old fashioned servido sobre un bloque de hielo" width="1200" height="800" loading="lazy"><figcaption>La barra</figcaption></figure>
+        <figure class="g g-sq"><img src="img/galeria-tartar.webp" alt="Tartar de atún con cilantro y gotas de gel cítrico" width="1000" height="1000" loading="lazy"><figcaption>Tartar de atún</figcaption></figure>
+        <figure class="g"><img src="img/galeria-cafe.webp" alt="Barista vertiendo leche para formar arte latte" width="1200" height="800" loading="lazy"><figcaption>Café de origen</figcaption></figure>
+        <figure class="g"><img src="img/galeria-ensalada.webp" alt="Ensalada de hojas frescas junto a una botella de aceite de oliva" width="1200" height="800" loading="lazy"><figcaption>Del huerto</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ RESERVAS ============ -->
+    <section class="section reservas" id="reservas">
+      <div class="wrap reservas-in">
+        <div class="reservas-text reveal">
+          <p class="eyebrow">Reservas</p>
+          <h2>Tu mesa, en <em>un minuto.</em></h2>
+          <p>Elige día, hora y cuántos vienen. Te llevamos a WhatsApp con el mensaje listo y te confirmamos la mesa enseguida.</p>
+          <ul class="checks">
+            <li>Sin anticipo para grupos de hasta 8 personas</li>
+            <li>Patio pet friendly y parqueadero para bicicletas</li>
+            <li>Celebraciones y grupos grandes: escríbenos</li>
+          </ul>
+        </div>
+        <form class="res-form reveal" data-reserva novalidate>
+          <div class="field">
+            <label for="rNombre">Nombre</label>
+            <input id="rNombre" name="nombre" type="text" autocomplete="name" placeholder="¿A nombre de quién?" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="rFecha">Fecha</label>
+              <input id="rFecha" name="fecha" type="date" required>
+            </div>
+            <div class="field">
+              <label for="rHora">Hora</label>
+              <select id="rHora" name="hora" required>
+                <option>12:30 p. m.</option><option>1:30 p. m.</option><option>2:30 p. m.</option>
+                <option selected>7:00 p. m.</option><option>8:00 p. m.</option><option>9:00 p. m.</option><option>10:00 p. m.</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="field people">
+            <legend>Personas</legend>
+            <div class="stepper stepper-lg">
+              <button type="button" data-people="-1" aria-label="Una persona menos">−</button>
+              <output data-people-out aria-live="polite">2</output>
+              <button type="button" data-people="1" aria-label="Una persona más">+</button>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="rNota">Algo que debamos saber <span>(opcional)</span></label>
+            <input id="rNota" name="nota" type="text" placeholder="Cumpleaños, alergias, mesa en el patio…">
+          </div>
+          <p class="form-error" data-res-error role="alert" hidden>Escribe tu nombre y elige una fecha para continuar.</p>
+          <button class="btn btn-ember btn-block" type="submit">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.100c-.200.600-1.300 1.200-1.800 1.200-.500.100-1 .200-3.300-.700-2.800-1.100-4.500-3.900-4.700-4.100-.100-.200-1.100-1.500-1.100-2.800 0-1.300.700-2 1-2.300.200-.300.500-.300.700-.300h.500c.200 0 .400 0 .600.500l.900 2.100c.100.200.100.400 0 .500l-.300.500-.400.400c-.100.200-.300.300-.100.600.200.300.800 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.300.100.500.100.700-.100l.800-1c.200-.300.400-.200.600-.100l2 .900c.300.200.500.200.500.400.100.100.100.700-.100 1.200z"/></svg>
+            Reservar por WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ VISÍTANOS ============ -->
+    <section class="section visita" id="visitanos">
+      <div class="wrap visita-in">
+        <div class="visita-card reveal">
+          <p class="eyebrow">Horarios</p>
+          <dl class="hours">
+            <div><dt>Lunes</dt><dd>Cerrado</dd></div>
+            <div><dt>Martes a jueves</dt><dd>12:00 m – 10:00 p. m.</dd></div>
+            <div><dt>Viernes y sábado</dt><dd>12:00 m – 11:30 p. m.</dd></div>
+            <div><dt>Domingos y festivos</dt><dd>12:00 m – 6:00 p. m.</dd></div>
+          </dl>
+        </div>
+        <div class="visita-card reveal" style="--d:.08s">
+          <p class="eyebrow">Dónde estamos</p>
+          <address>
+            Circular 74 # 39 – 12<br>
+            Laureles, Medellín<br>
+            <a href="tel:+573000000000">+57 300 000 0000</a>
+          </address>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Laureles+Medell%C3%ADn" target="_blank" rel="noopener">Cómo llegar
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+        <a class="map reveal" style="--d:.16s" href="https://www.google.com/maps/search/?api=1&query=Laureles+Medell%C3%ADn" target="_blank" rel="noopener" aria-label="Abrir la ubicación en Google Maps">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g class="map-streets" fill="none" stroke-linecap="round">
+              <path d="M-20 60 C80 40 160 90 420 50"/><path d="M-20 150 C120 130 220 180 420 140"/><path d="M-20 240 C100 220 260 270 420 230"/>
+              <path d="M70 -20 C60 100 110 200 80 320"/><path d="M190 -20 C200 90 170 210 200 320"/><path d="M310 -20 C300 110 340 200 320 320"/>
+              <circle cx="200" cy="150" r="62"/><circle cx="200" cy="150" r="118"/>
+            </g>
+          </svg>
+          <span class="pin"><span></span></span>
+          <span class="map-label">Brasa Aurora<small>Abrir en Maps</small></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-big" aria-hidden="true">Brasa <em>Aurora</em></p>
+      <div class="footer-row">
+        <nav aria-label="Pie de página">
+          <a href="#carta">Carta</a><a href="#historia">Historia</a><a href="#galeria">Galería</a><a href="#reservas">Reservas</a><a href="#visitanos">Visítanos</a>
+        </nav>
+        <p class="footer-social"><a href="#inicio">Instagram</a><a href="#inicio">TikTok</a><a href="https://wa.me/573000000000" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+      <p class="footer-legal">© <span data-year>2026</span> Brasa Aurora. Sitio de demostración: el restaurante, la dirección y el teléfono son ficticios.</p>
+    </div>
+  </footer>
+
+  <!-- ============ PEDIDO: botón flotante + panel ============ -->
+  <button class="fab" type="button" data-cart-open aria-haspopup="dialog" aria-controls="pedido">
+    <span class="fab-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <b data-cart-count>0</b>
+    </span>
+    <span class="fab-txt"><small>Tu pedido</small><strong data-cart-total>$0</strong></span>
+  </button>
+
+  <div class="scrim" data-cart-close hidden></div>
+  <aside class="drawer" id="pedido" role="dialog" aria-modal="true" aria-labelledby="pedidoTitulo" hidden>
+    <header class="drawer-head">
+      <h2 id="pedidoTitulo">Tu pedido</h2>
+      <button class="icon-btn" type="button" data-cart-close aria-label="Cerrar pedido">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <div class="drawer-body">
+      <p class="empty" data-cart-empty>Todavía no has agregado nada.<br>Toca <b>+</b> en la carta para empezar.</p>
+      <ul class="cart-list" data-cart-list></ul>
+      <div class="order-opts" data-cart-opts>
+        <fieldset class="seg">
+          <legend>¿Cómo lo quieres?</legend>
+          <label><input type="radio" name="modo" value="Recoger en el restaurante" checked><span>Recoger</span></label>
+          <label><input type="radio" name="modo" value="Domicilio"><span>Domicilio</span></label>
+          <label><input type="radio" name="modo" value="Para comer en la mesa"><span>En mesa</span></label>
+        </fieldset>
+        <div class="field">
+          <label for="pNombre">Tu nombre</label>
+          <input id="pNombre" type="text" autocomplete="name" placeholder="Para saber quién pide">
+        </div>
+        <div class="field">
+          <label for="pNota">Notas <span>(opcional)</span></label>
+          <textarea id="pNota" rows="2" placeholder="Dirección, término de la carne, alergias…"></textarea>
+        </div>
+      </div>
+    </div>
+    <footer class="drawer-foot" data-cart-foot>
+      <div class="total"><span>Total</span><strong data-cart-total>$0</strong></div>
+      <a class="btn btn-wa btn-block" data-cart-send href="https://wa.me/573000000000" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.100c-.200.600-1.300 1.200-1.800 1.200-.500.100-1 .200-3.300-.700-2.800-1.100-4.500-3.900-4.700-4.100-.100-.200-1.100-1.500-1.100-2.800 0-1.300.700-2 1-2.300.200-.300.500-.300.700-.300h.500c.200 0 .400 0 .600.500l.900 2.100c.100.200.100.400 0 .500l-.300.500-.400.400c-.100.200-.300.300-.100.600.200.300.800 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.300.100.500.100.700-.100l.800-1c.200-.300.400-.200.600-.100l2 .900c.300.200.500.200.500.400.100.100.100.700-.100 1.200z"/></svg>
+        Enviar pedido por WhatsApp
+      </a>
+      <button class="link-btn" type="button" data-cart-clear>Vaciar pedido</button>
+    </footer>
+  </aside>
+
+  <script src="script.js" defer></script>
+  <script src="../preview-bar.js" data-template="Aurora" data-tier="catalog" defer></script>
+</body>
+</html>

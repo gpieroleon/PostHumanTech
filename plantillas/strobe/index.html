@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VEKTRA — DJ y productor · Techno melódico desde Medellín</title>
+  <meta name="description" content="VEKTRA, DJ y productor de techno melódico y house hipnótico. Sets, próximas fechas, residencias y booking.">
+  <meta name="theme-color" content="#000000">
+  <!-- Marca "js" para activar las animaciones de entrada: sin JavaScript todo el contenido se ve tal cual -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="header" data-header>
+    <a class="logo" href="#inicio" aria-label="VEKTRA, inicio">
+      <span class="logo-mark" aria-hidden="true"></span>VEKTRA
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#sets">Sets</a>
+      <a href="#fechas">Fechas</a>
+      <a href="#escenarios">Escenarios</a>
+      <a href="#bio">Bio</a>
+      <a href="#galeria">Galería</a>
+    </nav>
+    <a class="btn btn-line header-cta" href="#booking">Booking</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn>
+      <span class="menu-btn-bars" aria-hidden="true"></span>
+      <span class="sr-only">Abrir menú</span>
+    </button>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="menu" id="menu" data-menu hidden>
+    <nav aria-label="Menú móvil">
+      <a href="#sets"><span>01</span>Sets</a>
+      <a href="#fechas"><span>02</span>Fechas</a>
+      <a href="#escenarios"><span>03</span>Escenarios</a>
+      <a href="#bio"><span>04</span>Bio</a>
+      <a href="#galeria"><span>05</span>Galería</a>
+      <a href="#booking"><span>06</span>Booking</a>
+    </nav>
+    <p class="menu-foot">Medellín, Colombia · booking@vektra.example</p>
+  </div>
+
+  <main id="contenido">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" data-hero>
+      <canvas class="hero-canvas" data-visualizer aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-top">
+        <p class="mono"><span class="live" aria-hidden="true"></span>DJ · Productor — Medellín, CO</p>
+        <p class="mono hero-next">Próxima fecha <strong>05 DIC · Sala Óxido</strong></p>
+      </div>
+
+      <h1 class="hero-name" data-name aria-label="Vektra">
+        <span aria-hidden="true">V</span><span aria-hidden="true">E</span><span aria-hidden="true">K</span><span aria-hidden="true">T</span><span aria-hidden="true">R</span><span aria-hidden="true">A</span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-lead">Techno melódico y house hipnótico para pistas que no miran el reloj. Nueve años girando, una residencia y un solo objetivo: que nadie se vaya antes del último disco.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#sets" data-magnetic>Escuchar sets <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-line" href="#booking" data-magnetic>Contratar</a>
+        </div>
+      </div>
+
+      <dl class="hero-data mono">
+        <div><dt>BPM</dt><dd data-bpm>126</dd></div>
+        <div><dt>Género</dt><dd>Melodic techno</dd></div>
+        <div><dt>Sello</dt><dd>Luz Fría Records</dd></div>
+        <div><dt>Estado</dt><dd>Agenda 2027 abierta</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ MARQUESINA ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Techno melódico</span><i></i><span class="out">Medellín</span><i></i><span>House hipnótico</span><i></i><span class="out">Bogotá</span><i></i><span>Progressive</span><i></i><span class="out">Ciudad de México</span><i></i><span>Live hybrid</span><i></i><span class="out">Madrid</span><i></i><span>Vinilo</span><i></i><span class="out">Berlín</span><i></i>
+        <span>Techno melódico</span><i></i><span class="out">Medellín</span><i></i><span>House hipnótico</span><i></i><span class="out">Bogotá</span><i></i><span>Progressive</span><i></i><span class="out">Ciudad de México</span><i></i><span>Live hybrid</span><i></i><span class="out">Madrid</span><i></i><span>Vinilo</span><i></i><span class="out">Berlín</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ SETS Y MIXES ============ -->
+    <section class="section" id="sets">
+      <header class="section-head">
+        <p class="mono section-index" data-reveal>01 — Sets y mixes</p>
+        <h2 class="title" data-reveal><span>Dale play.</span> <span class="out">Sube el volumen.</span></h2>
+        <p class="section-note mono" data-reveal>Demostración visual: esta plantilla no reproduce audio. En tu sitio se conecta a tu SoundCloud, Mixcloud o archivos propios.</p>
+      </header>
+
+      <div class="sets">
+        <article class="set" data-set data-duration="7102" data-start="0.18" data-reveal>
+          <div class="set-top"><span class="mono">SET 01</span><span class="tag">En vivo</span></div>
+          <h3>Óxido Sessions 014</h3>
+          <p class="set-meta mono">Sala Óxido, Medellín · 126 BPM · Techno melódico</p>
+          <div class="set-player">
+            <button class="play" type="button" aria-pressed="false" data-play>
+              <span class="play-icon" aria-hidden="true"></span><span class="sr-only">Reproducir Óxido Sessions 014</span>
+            </button>
+            <div class="wave" data-wave data-seed="7" aria-hidden="true"></div>
+            <p class="set-time mono"><span data-elapsed>21:18</span> / 1:58:22</p>
+          </div>
+        </article>
+
+        <article class="set" data-set data-duration="5530" data-start="0.42" data-reveal>
+          <div class="set-top"><span class="mono">SET 02</span><span class="tag">Festival</span></div>
+          <h3>Marea Negra · Cierre del escenario norte</h3>
+          <p class="set-meta mono">Cartagena · 128 BPM · Peak time</p>
+          <div class="set-player">
+            <button class="play" type="button" aria-pressed="false" data-play>
+              <span class="play-icon" aria-hidden="true"></span><span class="sr-only">Reproducir Marea Negra, cierre del escenario norte</span>
+            </button>
+            <div class="wave" data-wave data-seed="19" aria-hidden="true"></div>
+            <p class="set-time mono"><span data-elapsed>38:42</span> / 1:32:10</p>
+          </div>
+        </article>
+
+        <article class="set" data-set data-duration="3598" data-start="0.06" data-reveal>
+          <div class="set-top"><span class="mono">SET 03</span><span class="tag">Radio</span></div>
+          <h3>Radio Subsuelo · Episodio 47</h3>
+          <p class="set-meta mono">Programa mensual · 122 BPM · House hipnótico</p>
+          <div class="set-player">
+            <button class="play" type="button" aria-pressed="false" data-play>
+              <span class="play-icon" aria-hidden="true"></span><span class="sr-only">Reproducir Radio Subsuelo, episodio 47</span>
+            </button>
+            <div class="wave" data-wave data-seed="31" aria-hidden="true"></div>
+            <p class="set-time mono"><span data-elapsed>03:35</span> / 59:58</p>
+          </div>
+        </article>
+
+        <article class="set" data-set data-duration="1476" data-start="0.6" data-reveal>
+          <div class="set-top"><span class="mono">SET 04</span><span class="tag">Estreno</span></div>
+          <h3>Luz Fría EP · Mezcla continua</h3>
+          <p class="set-meta mono">Luz Fría Records · 124 BPM · 4 temas originales</p>
+          <div class="set-player">
+            <button class="play" type="button" aria-pressed="false" data-play>
+              <span class="play-icon" aria-hidden="true"></span><span class="sr-only">Reproducir Luz Fría EP, mezcla continua</span>
+            </button>
+            <div class="wave" data-wave data-seed="53" aria-hidden="true"></div>
+            <p class="set-time mono"><span data-elapsed>14:45</span> / 24:36</p>
+          </div>
+        </article>
+      </div>
+
+      <ul class="platforms mono" data-reveal>
+        <li><a href="#">SoundCloud ↗</a></li>
+        <li><a href="#">Mixcloud ↗</a></li>
+        <li><a href="#">Spotify ↗</a></li>
+        <li><a href="#">Beatport ↗</a></li>
+        <li><a href="#">YouTube ↗</a></li>
+      </ul>
+    </section>
+
+    <!-- ============ PRÓXIMAS FECHAS ============ -->
+    <section class="section section-panel" id="fechas">
+      <header class="section-head">
+        <p class="mono section-index" data-reveal>02 — Próximas fechas</p>
+        <h2 class="title" data-reveal><span>En cabina</span> <span class="out">este invierno.</span></h2>
+      </header>
+
+      <ol class="gigs">
+        <li class="gig" data-reveal>
+          <time class="gig-date" datetime="2026-12-05"><b>05</b><span class="mono">DIC 2026</span></time>
+          <div class="gig-place"><h3>Sala Óxido</h3><p class="mono">Medellín, CO · Residencia · All night long</p></div>
+          <a class="btn btn-line gig-btn" href="#">Tickets <span class="sr-only">para Sala Óxido, 5 de diciembre</span></a>
+        </li>
+        <li class="gig" data-reveal>
+          <time class="gig-date" datetime="2026-12-12"><b>12</b><span class="mono">DIC 2026</span></time>
+          <div class="gig-place"><h3>Club Nueve Norte</h3><p class="mono">Bogotá, CO · Con Mara Íñiguez (b2b)</p></div>
+          <a class="btn btn-line gig-btn" href="#">Tickets <span class="sr-only">para Club Nueve Norte, 12 de diciembre</span></a>
+        </li>
+        <li class="gig is-sold" data-reveal>
+          <time class="gig-date" datetime="2026-12-19"><b>19</b><span class="mono">DIC 2026</span></time>
+          <div class="gig-place"><h3>Bóveda 27</h3><p class="mono">Ciudad de México, MX · Closing set</p></div>
+          <span class="gig-sold mono">Agotado</span>
+        </li>
+        <li class="gig" data-reveal>
+          <time class="gig-date" datetime="2026-12-31"><b>31</b><span class="mono">DIC 2026</span></time>
+          <div class="gig-place"><h3>Festival Marea Negra</h3><p class="mono">Cartagena, CO · Año nuevo · Escenario norte</p></div>
+          <a class="btn btn-line gig-btn" href="#">Tickets <span class="sr-only">para Festival Marea Negra, 31 de diciembre</span></a>
+        </li>
+        <li class="gig" data-reveal>
+          <time class="gig-date" datetime="2027-01-16"><b>16</b><span class="mono">ENE 2027</span></time>
+          <div class="gig-place"><h3>Nave Límite</h3><p class="mono">Madrid, ES · Luz Fría Showcase</p></div>
+          <a class="btn btn-line gig-btn" href="#">Tickets <span class="sr-only">para Nave Límite, 16 de enero</span></a>
+        </li>
+        <li class="gig" data-reveal>
+          <time class="gig-date" datetime="2027-01-23"><b>23</b><span class="mono">ENE 2027</span></time>
+          <div class="gig-place"><h3>Kessel Raum</h3><p class="mono">Berlín, DE · Debut en la ciudad</p></div>
+          <a class="btn btn-line gig-btn" href="#">Tickets <span class="sr-only">para Kessel Raum, 23 de enero</span></a>
+        </li>
+      </ol>
+      <p class="gigs-foot mono" data-reveal>¿Tu ciudad no aparece? <a href="#booking">Llévame a tu club →</a></p>
+    </section>
+
+    <!-- ============ ESCENARIOS: tira horizontal (fija en escritorio, carrusel en móvil) ============ -->
+    <section class="stage" id="escenarios" data-stage aria-labelledby="escenarios-t">
+      <div class="stage-sticky">
+        <header class="stage-head">
+          <p class="mono section-index">03 — Residencias, clubes y festivales</p>
+          <h2 class="title" id="escenarios-t"><span>Donde ya</span> <span class="out">sonó.</span></h2>
+        </header>
+        <div class="stage-scroller" data-stage-scroller tabindex="0" role="group" aria-label="Escenarios, desliza horizontalmente">
+          <ul class="stage-track" data-stage-track>
+            <li class="venue"><p class="mono">Residencia mensual · desde 2022</p><h3>SALA<br>ÓXIDO</h3><p class="venue-city mono">Medellín, CO</p></li>
+            <li class="venue"><p class="mono">Festival · 2024, 2025, 2026</p><h3>MAREA<br>NEGRA</h3><p class="venue-city mono">Cartagena, CO</p></li>
+            <li class="venue"><p class="mono">Club invitado · 6 fechas</p><h3>NUEVE<br>NORTE</h3><p class="venue-city mono">Bogotá, CO</p></li>
+            <li class="venue"><p class="mono">Closing sets · 2025–2026</p><h3>BÓVEDA<br>27</h3><p class="venue-city mono">Ciudad de México, MX</p></li>
+            <li class="venue"><p class="mono">Showcase del sello</p><h3>NAVE<br>LÍMITE</h3><p class="venue-city mono">Madrid, ES</p></li>
+            <li class="venue"><p class="mono">Festival de solsticio · 2025</p><h3>SOLSTICIO<br>SONORO</h3><p class="venue-city mono">Valparaíso, CL</p></li>
+            <li class="venue"><p class="mono">Programa mensual · 47 episodios</p><h3>RADIO<br>SUBSUELO</h3><p class="venue-city mono">En línea</p></li>
+          </ul>
+        </div>
+        <div class="stage-progress" aria-hidden="true"><span data-stage-bar></span></div>
+      </div>
+    </section>
+
+    <!-- ============ BIO ============ -->
+    <section class="section" id="bio">
+      <header class="section-head">
+        <p class="mono section-index" data-reveal>04 — Bio</p>
+      </header>
+      <div class="bio">
+        <div class="bio-text">
+          <p class="bio-statement" data-words>Empecé poniendo discos en una bodega de Guayabal para cuarenta personas. Hoy cierro escenarios de festival, pero sigo armando cada set como esa primera noche: sin guion, leyendo la pista y dejando que el bajo haga el resto.</p>
+          <p class="bio-body" data-reveal>VEKTRA es el proyecto de Valeria Estrada, DJ y productora nacida en Medellín. Su sonido cruza el techno melódico con percusiones de house hipnótico y sintetizadores analógicos grabados en una sola toma. Publica en Luz Fría Records, conduce el programa mensual Radio Subsuelo y mantiene desde 2022 una residencia de noche completa en Sala Óxido.</p>
+          <a class="btn btn-line" href="#booking" data-reveal>Descargar press kit</a>
+        </div>
+        <div class="bio-card" data-reveal aria-hidden="true">
+          <div class="bio-rings"><i></i><i></i><i></i><i></i></div>
+          <span class="bio-mono">V</span>
+          <p class="mono bio-card-foot">VEKTRA · Est. 2017</p>
+        </div>
+      </div>
+
+      <dl class="stats">
+        <div data-reveal><dd><span data-count="9">9</span></dd><dt class="mono">años en cabina</dt></div>
+        <div data-reveal><dd><span data-count="240">240</span>+</dd><dt class="mono">shows en vivo</dt></div>
+        <div data-reveal><dd><span data-count="14">14</span></dd><dt class="mono">países</dt></div>
+        <div data-reveal><dd><span data-count="3.2" data-decimals="1">3,2</span> M</dd><dt class="mono">reproducciones</dt></div>
+      </dl>
+    </section>
+
+    <!-- ============ GALERÍA ============
+         Las piezas son arte generado con CSS. Para usar fotos del cliente,
+         reemplaza <div class="art art-x"></div> por <img src="img/foto.webp" alt="..." width="1200" height="800" loading="lazy"> -->
+    <section class="section section-panel" id="galeria">
+      <header class="section-head">
+        <p class="mono section-index" data-reveal>05 — Galería</p>
+        <h2 class="title" data-reveal><span>Luces,</span> <span class="out">humo y bajo.</span></h2>
+      </header>
+      <div class="gallery">
+        <figure class="tile tile-a" data-reveal><div class="art art-lasers" role="img" aria-label="Ilustración: abanico de láseres azules sobre la pista"></div><figcaption class="mono">Sala Óxido · Medellín · 2026</figcaption></figure>
+        <figure class="tile tile-b" data-reveal><div class="art art-deck" role="img" aria-label="Ilustración: plato de vinilo girando"></div><figcaption class="mono">Solo vinilo · Radio Subsuelo</figcaption></figure>
+        <figure class="tile tile-c" data-reveal><div class="art art-strobe" role="img" aria-label="Ilustración: pared de luces en cuadrícula"></div><figcaption class="mono">Bóveda 27 · CDMX</figcaption></figure>
+        <figure class="tile tile-d" data-reveal><div class="art art-crowd" role="img" aria-label="Ilustración: siluetas del público frente al escenario iluminado"></div><figcaption class="mono">Marea Negra · Escenario norte</figcaption></figure>
+        <figure class="tile tile-e" data-reveal><div class="art art-beams" role="img" aria-label="Ilustración: haces de luz cruzando el humo"></div><figcaption class="mono">Nave Límite · Madrid</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section" id="booking">
+      <header class="section-head">
+        <p class="mono section-index" data-reveal>06 — Booking</p>
+        <h2 class="title" data-reveal><span>Llévame</span> <span class="out">a tu pista.</span></h2>
+      </header>
+
+      <div class="booking">
+        <div class="booking-info">
+          <p class="booking-lead" data-reveal>Clubes, festivales, marcas y eventos privados. Respondo en menos de 24 horas con disponibilidad y condiciones.</p>
+          <div class="booking-actions" data-reveal>
+            <a class="btn btn-primary" data-wa data-msg="Hola, quiero consultar disponibilidad de VEKTRA para un evento." href="https://wa.me/573000000000" target="_blank" rel="noopener" data-magnetic>Escribir por WhatsApp</a>
+            <a class="btn btn-line" href="#" data-presskit>Press kit (PDF) ↓</a>
+          </div>
+          <p class="mono booking-mail" data-reveal>booking@vektra.example · +57 300 000 0000</p>
+
+          <div class="rider" data-reveal>
+            <h3 class="mono">Rider técnico resumido</h3>
+            <ul>
+              <li><span>Reproductores</span><span>3 unidades digitales de formato club, enlazadas</span></li>
+              <li><span>Mezclador</span><span>4 canales con envío y retorno de efectos</span></li>
+              <li><span>Monitores</span><span>2 de cabina, 12" mínimo, control independiente</span></li>
+              <li><span>Extra</span><span>Mesa de 60 cm para sintetizador y caja de ritmos</span></li>
+              <li><span>Duración</span><span>Sets de 90 min a noche completa</span></li>
+              <li><span>Viaja con</span><span>1 persona (tour manager)</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="booking-form" data-reveal>
+          <form class="form" novalidate data-form>
+            <div class="field">
+              <label for="f-name">Nombre</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="error" data-error-for="f-name" hidden>Escribe tu nombre.</p>
+            </div>
+            <div class="field">
+              <label for="f-email">Correo</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              <p class="error" data-error-for="f-email" hidden>Escribe un correo válido.</p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-date">Fecha del evento</label>
+                <input id="f-date" name="date" type="date" required>
+                <p class="error" data-error-for="f-date" hidden>Indica la fecha.</p>
+              </div>
+              <div class="field">
+                <label for="f-city">Ciudad</label>
+                <input id="f-city" name="city" type="text" autocomplete="address-level2" required>
+                <p class="error" data-error-for="f-city" hidden>Indica la ciudad.</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-type">Tipo de evento</label>
+              <select id="f-type" name="type" required>
+                <option value="">Selecciona</option>
+                <option>Club</option>
+                <option>Festival</option>
+                <option>Marca o corporativo</option>
+                <option>Evento privado</option>
+              </select>
+              <p class="error" data-error-for="f-type" hidden>Elige un tipo de evento.</p>
+            </div>
+            <div class="field">
+              <label for="f-msg">Cuéntame del evento <span class="opt">(opcional)</span></label>
+              <textarea id="f-msg" name="message" rows="3"></textarea>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit">Enviar solicitud</button>
+            <p class="form-legal mono">Formulario de demostración: no envía datos.</p>
+          </form>
+
+          <div class="form-ok" data-form-ok hidden tabindex="-1">
+            <p class="mono">Solicitud recibida</p>
+            <h3>Gracias, <span data-ok-name>equipo</span>.</h3>
+            <p>Te respondo en menos de 24 horas con disponibilidad y condiciones para tu fecha.</p>
+            <button class="btn btn-line" type="button" data-form-reset>Enviar otra solicitud</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <p class="footer-name" aria-hidden="true">VEKTRA</p>
+    <div class="footer-row">
+      <ul class="footer-social mono">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">SoundCloud</a></li>
+        <li><a href="#">Spotify</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+      <p class="mono footer-legal">© <span data-year>2026</span> VEKTRA · Proyecto y datos ficticios, creados para esta demostración.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" data-wa data-msg="Hola, quiero consultar disponibilidad de VEKTRA para un evento." href="https://wa.me/573000000000" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.36A9.93 9.93 0 1 0 12.04 2Zm0 1.8a8.12 8.12 0 0 1 6.9 12.4 8.13 8.13 0 0 1-10.9 2.9l-.36-.2-3.07.8.82-2.98-.23-.38A8.12 8.12 0 0 1 12.04 3.8Zm-3.5 4.3c-.2 0-.5.07-.76.36-.26.28-1 .97-1 2.37s1.02 2.75 1.16 2.94c.14.2 1.98 3.14 4.88 4.28 2.4.95 2.9.76 3.42.71.52-.05 1.68-.69 1.92-1.35.24-.67.24-1.24.17-1.36-.07-.11-.26-.18-.55-.33-.28-.14-1.68-.83-1.94-.92-.26-.1-.45-.14-.64.14-.2.29-.74.92-.9 1.11-.17.2-.33.21-.62.07-.28-.14-1.2-.44-2.28-1.4a8.5 8.5 0 0 1-1.58-1.97c-.17-.28-.02-.44.12-.58.13-.13.29-.33.43-.5.14-.16.19-.28.28-.47.1-.19.05-.36-.02-.5-.07-.14-.63-1.56-.88-2.13-.22-.52-.45-.45-.62-.46l-.53-.01Z"/></svg>
+  </a>
+
+  <div class="cursor" data-cursor aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+  <script src="../preview-bar.js" data-template="Strobe" data-tier="premium" defer></script>
+</body>
+</html>

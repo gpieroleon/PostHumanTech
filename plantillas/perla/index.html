@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nácar — Accesorios y ropa hechos para tus días</title>
+  <meta name="description" content="Nácar: aretes, collares, bolsos, accesorios y ropa en ediciones pequeñas. Arma tu pedido y ciérralo por WhatsApp. Envíos a toda Colombia.">
+  <meta name="theme-color" content="#f5e3df">
+  <script>document.documentElement.className = 'js';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#tienda">Ir a la tienda</a>
+
+  <!-- ============ BARRA DE ANUNCIO ============ -->
+  <p class="announce">
+    <span>Envío gratis desde $250.000</span>
+    <i aria-hidden="true">✦</i>
+    <span>Cambios fáciles hasta 15 días</span>
+    <i aria-hidden="true" class="announce-extra">✦</i>
+    <span class="announce-extra">Pedidos por WhatsApp</span>
+  </p>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="header">
+    <div class="wrap header-in">
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <a class="logo" href="#inicio" aria-label="Nácar, inicio">Nácar<span aria-hidden="true">.</span></a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#tienda">Tienda</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="wishBtn" aria-label="Favoritos: 0">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span class="count" id="wishCount" hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn" id="bagBtn" aria-label="Bolsa: 0 piezas">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5.5 8.5h13l1 11.5h-15z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.8 8.5V7a3.2 3.2 0 0 1 6.4 0v1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="count" data-bag-count data-hide-empty hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Colección Brisa · edición pequeña</p>
+          <h1 class="reveal" style="--d:1">Piezas delicadas para <em>todos tus días.</em></h1>
+          <p class="hero-sub reveal" style="--d:2">
+            Joyas, bolsos, accesorios y ropa que escogemos y diseñamos en Medellín y hacemos en tandas cortas. Elige lo que te enamora y cierra tu pedido por WhatsApp, con una persona de verdad.
+          </p>
+          <div class="hero-cta reveal" style="--d:3">
+            <a class="btn btn-wine" href="#tienda">Ver la colección</a>
+            <a class="btn btn-line" href="#como-comprar">Cómo comprar</a>
+          </div>
+          <ul class="hero-facts reveal" style="--d:4">
+            <li><strong>4,9</strong> de 5 en 620 reseñas</li>
+            <li><strong>24–72 h</strong> para recibir tu pedido</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <span class="arch arch-a"><img src="img/hero.webp" alt="" width="691" height="864" fetchpriority="high"></span>
+          <span class="arch arch-b"><img src="img/hero-b.webp" alt="" width="560" height="560"></span>
+          <span class="arch arch-c"><img src="img/hero-c.webp" alt="" width="560" height="700"></span>
+          <span class="spark spark-1">✦</span>
+          <span class="spark spark-2">✦</span>
+          <span class="seal">
+            <svg viewBox="0 0 120 120" width="120" height="120">
+              <defs><path id="sealPath" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+              <text><textPath href="#sealPath">HECHO CON CARIÑO · MEDELLÍN · EDICIÓN PEQUEÑA · </textPath></text>
+            </svg>
+            <b>N</b>
+          </span>
+        </div>
+      </div>
+
+      <!-- Accesos rápidos por categoría -->
+      <div class="wrap">
+        <ul class="quick reveal">
+          <li><a href="#tienda" data-goto-cat="aretes"><span><img src="img/aretes-ambar.webp" alt="" width="800" height="1000" loading="lazy" decoding="async"></span>Aretes</a></li>
+          <li><a href="#tienda" data-goto-cat="collares"><span><img src="img/collar-brisa.webp" alt="" width="738" height="922" loading="lazy" decoding="async"></span>Collares</a></li>
+          <li><a href="#tienda" data-goto-cat="anillos"><span><img src="img/anillo-rocio.webp" alt="" width="691" height="864" loading="lazy" decoding="async"></span>Anillos</a></li>
+          <li><a href="#tienda" data-goto-cat="bolsos"><span><img src="img/mini-jazmin.webp" alt="" width="800" height="1000" loading="lazy" decoding="async"></span>Bolsos</a></li>
+          <li><a href="#tienda" data-goto-cat="accesorios"><span><img src="img/sombrero-marea.webp" alt="" width="706" height="882" loading="lazy" decoding="async"></span>Accesorios</a></li>
+          <li><a href="#tienda" data-goto-cat="ropa"><span><img src="img/vestido-brisa.webp" alt="" width="783" height="979" loading="lazy" decoding="async"></span>Ropa</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TIENDA ============ -->
+    <section class="shop" id="tienda" aria-labelledby="tiendaTitle">
+      <div class="wrap">
+        <div class="head">
+          <p class="eyebrow reveal">La tienda</p>
+          <h2 id="tiendaTitle" class="reveal" style="--d:1">Lo nuevo y lo de <em>siempre.</em></h2>
+        </div>
+
+        <div class="toolbar">
+          <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+          <div class="tools">
+            <label class="field field-search">
+              <span class="sr-only">Buscar en la tienda</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <input type="search" id="search" placeholder="Buscar: collar, bolso, vestido…" autocomplete="off">
+            </label>
+            <label class="field field-sort">
+              <span class="sr-only">Ordenar</span>
+              <select id="sort">
+                <option value="destacados">Destacados</option>
+                <option value="novedades">Novedades primero</option>
+                <option value="ofertas">Ofertas primero</option>
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <p class="shop-status" id="shopStatus" role="status" aria-live="polite"></p>
+
+        <ul class="grid" id="grid"></ul>
+
+        <div class="shop-empty" id="shopEmpty" hidden>
+          <p>No encontramos piezas con esa búsqueda.</p>
+          <button type="button" class="btn btn-line" id="shopReset">Ver toda la tienda</button>
+        </div>
+        <noscript><p class="shop-empty">Activa JavaScript para ver el catálogo y armar tu pedido.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ LOOKBOOK ============ -->
+    <section class="lookbook" id="lookbook" aria-labelledby="lookTitle">
+      <div class="wrap">
+        <div class="head head-light">
+          <p class="eyebrow reveal">Lookbook</p>
+          <h2 id="lookTitle" class="reveal" style="--d:1">Tres maneras de <em>llevarlo.</em></h2>
+          <p class="head-sub reveal" style="--d:2">Combinaciones que armamos en el taller. Toca una pieza para verla de cerca.</p>
+        </div>
+        <div class="looks" id="looks"></div>
+      </div>
+    </section>
+
+    <!-- ============ NUESTRA HISTORIA ============ -->
+    <section class="story" aria-labelledby="storyTitle">
+      <div class="wrap story-in">
+        <div class="story-art reveal" aria-hidden="true">
+          <span class="arch arch-story"><img src="img/story.webp" alt="" width="691" height="864" loading="lazy" decoding="async"></span>
+          <span class="story-tag">Tandas de máximo 40 piezas</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow reveal">Nuestra historia</p>
+          <h2 id="storyTitle" class="reveal" style="--d:1">Empezó en una mesa de <em>comedor.</em></h2>
+          <p class="reveal" style="--d:2">Nácar nació de armar collares para las amigas. Hoy somos un taller pequeño en Laureles: diseñamos cada pieza, la producimos en tandas cortas y la empacamos a mano con una nota escrita.</p>
+          <p class="reveal" style="--d:3">No hacemos temporadas enormes ni rebajas eternas. Preferimos pocas cosas, bien hechas, que quieras usar muchas veces.</p>
+          <ul class="story-points reveal" style="--d:4">
+            <li><strong>Baño de oro 18 k</strong> sobre latón, sin níquel</li>
+            <li><strong>Telas con forro</strong> y costuras francesas</li>
+            <li><strong>Empaque de regalo</strong> incluido siempre</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO COMPRAR ============ -->
+    <section class="how" id="como-comprar" aria-labelledby="howTitle">
+      <div class="wrap">
+        <div class="head head-center">
+          <p class="eyebrow reveal">Cómo comprar</p>
+          <h2 id="howTitle" class="reveal" style="--d:1">Tu pedido en <em>tres pasos.</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-n" aria-hidden="true">1</span>
+            <h3>Elige tus piezas</h3>
+            <p>Agrega a la bolsa lo que te guste, con color y talla. No necesitas crear cuenta.</p>
+          </li>
+          <li class="reveal" style="--d:1">
+            <span class="step-n" aria-hidden="true">2</span>
+            <h3>Envíanos el pedido por WhatsApp</h3>
+            <p>Tu bolsa llega escrita y lista. Te confirmamos disponibilidad en minutos.</p>
+          </li>
+          <li class="reveal" style="--d:2">
+            <span class="step-n" aria-hidden="true">3</span>
+            <h3>Paga y recibe</h3>
+            <p>Transferencia, Nequi o contraentrega. Despachamos al día siguiente.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ OPINIONES ============ -->
+    <section class="reviews" id="opiniones" aria-labelledby="revTitle">
+      <div class="wrap">
+        <div class="head">
+          <p class="eyebrow reveal">Opiniones</p>
+          <h2 id="revTitle" class="reveal" style="--d:1">Lo que dicen <em>ellas.</em></h2>
+        </div>
+        <ul class="rev-grid">
+          <li class="rev reveal">
+            <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote>«La gargantilla llegó en una cajita preciosa, con una nota a mano. Se nota el cuidado en cada detalle.»</blockquote>
+            <p class="rev-who"><span class="avatar" aria-hidden="true">LM</span> Luisa M. · Bogotá</p>
+          </li>
+          <li class="rev reveal" style="--d:1">
+            <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote>«Pedí por WhatsApp un martes y el jueves ya tenía mi vestido. La talla, perfecta gracias a la asesoría.»</blockquote>
+            <p class="rev-who"><span class="avatar" aria-hidden="true">CR</span> Camila R. · Cali</p>
+          </li>
+          <li class="rev reveal" style="--d:2">
+            <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote>«Llevo meses usando las argollas a diario y siguen igual de doradas. Ya voy por el tercer pedido.»</blockquote>
+            <p class="rev-who"><span class="avatar" aria-hidden="true">VT</span> Valentina T. · Medellín</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TIRA DE INSTAGRAM ============ -->
+    <section class="insta" aria-labelledby="instaTitle">
+      <div class="wrap insta-head">
+        <h2 id="instaTitle" class="reveal">Síguenos en <em>@nacar.taller</em></h2>
+        <a class="btn btn-line reveal" href="#" style="--d:1">Ver Instagram</a>
+      </div>
+      <ul class="insta-strip" aria-label="Publicaciones recientes">
+        <li><a href="#" class="tint-blush" aria-label="Publicación: perchero de la colección"><img src="img/insta-1.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></a></li>
+        <li><a href="#" class="tint-wine" aria-label="Publicación: gafas y camiseta de rayas"><img src="img/insta-2.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></a></li>
+        <li><a href="#" class="tint-champagne" aria-label="Publicación: empaque de regalo"><img src="img/insta-3.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></a></li>
+        <li><a href="#" class="tint-mauve" aria-label="Publicación: vestidos en el taller"><img src="img/insta-4.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></a></li>
+        <li><a href="#" class="tint-rose" aria-label="Publicación: sombrero y gafas de sol"><img src="img/insta-5.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></a></li>
+        <li><a href="#" class="tint-ivory" aria-label="Publicación: collar largo con dije"><img src="img/insta-6.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></a></li>
+      </ul>
+    </section>
+
+    <!-- ============ PREGUNTAS ============ -->
+    <section class="faq" id="preguntas" aria-labelledby="faqTitle">
+      <div class="wrap faq-in">
+        <div class="head">
+          <p class="eyebrow reveal">Preguntas frecuentes</p>
+          <h2 id="faqTitle" class="reveal" style="--d:1">Antes de <em>pedir.</em></h2>
+          <p class="head-sub reveal" style="--d:2">¿Otra duda? Escríbenos por WhatsApp y te respondemos el mismo día.</p>
+        </div>
+        <div class="faq-list">
+          <details class="reveal" open>
+            <summary>¿Cuánto cuesta y cuánto tarda el envío?</summary>
+            <p>Enviamos a toda Colombia. El envío nacional cuesta $12.000 y es gratis desde $250.000. En Medellín llega en 24 horas; al resto del país, entre 2 y 3 días hábiles.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Qué medios de pago reciben?</summary>
+            <p>Transferencia bancaria, Nequi y contraentrega en las principales ciudades. Te enviamos los datos por WhatsApp al confirmar tu pedido: en esta página no se paga nada.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Puedo cambiar una pieza?</summary>
+            <p>Sí. Tienes 15 días desde que la recibes para cambiar talla o color, siempre que esté sin uso y con su empaque. Los aretes, por higiene, no tienen cambio.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Cómo sé cuál es mi talla?</summary>
+            <p>Cada prenda indica su horma en la descripción. Si dudas, cuéntanos tus medidas por WhatsApp y te recomendamos la talla.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿La joyería se pone oscura?</summary>
+            <p>Usamos baño de oro de 18 k sobre latón. Con cuidado básico (sin perfume directo ni piscina) conserva su color por mucho tiempo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOLETÍN ============ -->
+    <section class="news" aria-labelledby="newsTitle">
+      <div class="wrap news-in">
+        <span class="news-spark" aria-hidden="true">✦</span>
+        <h2 id="newsTitle" class="reveal">Entérate primero de cada <em>tanda nueva.</em></h2>
+        <p class="reveal" style="--d:1">Un correo al mes, sin ruido. Y 10 % en tu primer pedido.</p>
+        <form id="news" class="news-form reveal" style="--d:2" novalidate>
+          <label class="sr-only" for="newsEmail">Tu correo electrónico</label>
+          <input type="email" id="newsEmail" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" aria-describedby="newsErr">
+          <button type="submit" class="btn btn-ivory">Suscribirme</button>
+          <p class="form-err" id="newsErr" role="alert"></p>
+        </form>
+        <p class="news-done" id="newsDone" tabindex="-1" hidden>¡Listo! Revisa tu correo: ahí va tu 10 %.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <a class="logo" href="#inicio" aria-label="Nácar, inicio">Nácar<span aria-hidden="true">.</span></a>
+        <p>Accesorios y ropa en ediciones pequeñas, hechos en Medellín.</p>
+      </div>
+      <nav class="footer-col" aria-label="Tienda">
+        <h3>Tienda</h3>
+        <a href="#tienda" data-goto-cat="aretes">Aretes</a>
+        <a href="#tienda" data-goto-cat="collares">Collares</a>
+        <a href="#tienda" data-goto-cat="bolsos">Bolsos</a>
+        <a href="#tienda" data-goto-cat="ropa">Ropa</a>
+      </nav>
+      <nav class="footer-col" aria-label="Ayuda">
+        <h3>Ayuda</h3>
+        <a href="#como-comprar">Cómo comprar</a>
+        <a href="#preguntas">Envíos y cambios</a>
+        <a href="#preguntas">Medios de pago</a>
+      </nav>
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <a href="https://wa.me/573000000000" target="_blank" rel="noopener">WhatsApp +57 300 000 0000</a>
+        <a href="mailto:hola@nacar.example">hola@nacar.example</a>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="wrap footer-legal">
+      <p>© <span id="year">2026</span> Nácar.</p>
+      <p>Tienda ficticia: demostración de plantilla. Productos, precios y reseñas son de ejemplo.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BOTÓN FLOTANTE DE LA BOLSA ============ -->
+  <button type="button" class="fab" id="fabBag" aria-label="Abrir tu bolsa (vacía)">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5.5 8.5h13l1 11.5h-15z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 8.5V7a3.2 3.2 0 0 1 6.4 0v1.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    <span class="fab-total" id="fabTotal">Tu bolsa</span>
+    <span class="fab-count" data-bag-count>0</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ VISTA RÁPIDA ============ -->
+  <dialog class="dlg qv" id="qv" aria-labelledby="qvName">
+    <button type="button" class="dlg-close" data-close aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <div class="qv-body" id="qvBody"></div>
+  </dialog>
+
+  <!-- ============ BOLSA ============ -->
+  <dialog class="dlg bag" id="bag" aria-labelledby="bagTitle">
+    <div class="bag-head">
+      <h2 id="bagTitle">Tu bolsa <span id="bagCountTitle"></span></h2>
+      <button type="button" class="dlg-close dlg-close-static" id="bagClose" data-close aria-label="Cerrar la bolsa">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="bag-empty" id="bagEmpty">
+      <span class="arch arch-empty" aria-hidden="true"><img src="img/hero-c.webp" alt="" width="560" height="700" loading="lazy" decoding="async"></span>
+      <p>Tu bolsa está vacía.</p>
+      <button type="button" class="btn btn-wine" data-close>Seguir mirando</button>
+    </div>
+
+    <div class="bag-filled" id="bagFilled" hidden>
+      <div class="bag-scroll">
+        <div class="ship">
+          <p id="shipText"></p>
+          <div class="ship-meter" id="shipMeter" role="progressbar" aria-label="Progreso hacia el envío gratis" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="shipBar"></i></div>
+        </div>
+        <ul class="lines" id="bagList"></ul>
+
+        <form class="bag-form" id="bagForm" novalidate>
+          <fieldset class="opt">
+            <legend>¿Cómo lo recibes?</legend>
+            <div class="opt-row">
+              <label class="pill-radio"><input type="radio" name="entrega" value="envio" checked><span>Envío nacional</span></label>
+              <label class="pill-radio"><input type="radio" name="entrega" value="recoger"><span>Recoger en Medellín</span></label>
+            </div>
+          </fieldset>
+          <div class="bag-fields">
+            <label class="field-stack">Tu nombre
+              <input type="text" id="bagName" name="nombre" autocomplete="name" aria-describedby="bagNameErr">
+              <span class="form-err" id="bagNameErr" role="alert"></span>
+            </label>
+            <label class="field-stack">Ciudad
+              <input type="text" id="bagCity" name="ciudad" autocomplete="address-level2" aria-describedby="bagCityErr">
+              <span class="form-err" id="bagCityErr" role="alert"></span>
+            </label>
+          </div>
+        </form>
+      </div>
+
+      <div class="bag-foot">
+        <dl class="sum">
+          <div><dt>Subtotal</dt><dd id="sumSub">$0</dd></div>
+          <div><dt>Envío</dt><dd id="sumShip">—</dd></div>
+          <div class="sum-total"><dt>Total</dt><dd id="sumTotal">$0</dd></div>
+        </dl>
+        <a class="btn btn-wa" id="bagCheckout" href="https://wa.me/573000000000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.5 21.5l4.7-1.3A9.5 9.5 0 1 0 12 2.500zm0 1.700a7.800 7.800 0 1 1-4 14.500l-.3-.2-2.700.800.800-2.700-.200-.3A7.800 7.800 0 0 1 12 4.200zm-3.300 3.900c-.2 0-.5.100-.700.400-.300.300-.900.900-.900 2.200s.900 2.500 1.100 2.700c.100.200 1.800 2.900 4.500 3.900 2.200.900 2.700.700 3.200.700.500-.100 1.500-.600 1.700-1.200.200-.600.200-1.100.200-1.200-.100-.100-.300-.200-.600-.300l-1.800-.900c-.300-.100-.500-.100-.700.200l-.800 1c-.100.200-.300.200-.600.100-.300-.200-1.100-.400-2.100-1.300-.800-.700-1.300-1.600-1.500-1.800-.100-.300 0-.400.100-.600l.500-.500c.100-.200.200-.300.300-.500.100-.200 0-.400 0-.500l-.800-1.900c-.200-.400-.400-.400-.600-.400z"/></svg>
+          Finalizar pedido por WhatsApp
+        </a>
+        <p class="bag-note">No pagas nada aquí: te confirmamos disponibilidad y medios de pago por chat.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="../preview-bar.js" data-template="Perla" data-tier="catalog" defer></script>
+</body>
+</html>
