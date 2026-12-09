@@ -905,7 +905,10 @@
       it: 'Mi interessa il template',
       pt: 'Tenho interesse no template'
     },
-    'form.submit': { es: 'Enviar solicitud', en: 'Send request', it: 'Invia richiesta', pt: 'Enviar solicitação' },
+    'form.submit': { es: 'Enviar por WhatsApp', en: 'Send via WhatsApp', it: 'Invia su WhatsApp', pt: 'Enviar pelo WhatsApp' },
+    'wa.label': { es: 'Escríbenos por WhatsApp', en: 'Message us on WhatsApp', it: 'Scrivici su WhatsApp', pt: 'Fale conosco no WhatsApp' },
+    'wa.hello': { es: 'Hola Post Human, quiero información sobre una página web.', en: 'Hi Post Human, I would like information about a website.', it: 'Ciao Post Human, vorrei informazioni su un sito web.', pt: 'Olá Post Human, quero informações sobre um site.' },
+    'wa.form_intro': { es: 'Hola Post Human, quiero cotizar una página web.', en: 'Hi Post Human, I would like a quote for a website.', it: 'Ciao Post Human, vorrei un preventivo per un sito web.', pt: 'Olá Post Human, quero um orçamento para um site.' },
     'form.note': {
       es: 'Al enviar aceptas ser contactado sobre tu proyecto. Nada de spam.',
       en: 'By submitting you agree to be contacted about your project. No spam.',
@@ -925,16 +928,16 @@
       pt: 'Insira um e-mail válido.'
     },
     'form.success_title': {
-      es: '¡Solicitud enviada!',
-      en: 'Request sent!',
-      it: 'Richiesta inviata!',
-      pt: 'Solicitação enviada!'
+      es: '¡Ya casi está!',
+      en: 'Almost done!',
+      it: 'Ci siamo quasi!',
+      pt: 'Quase pronto!'
     },
     'form.success_text': {
-      es: 'Gracias por escribirnos. Te contactaremos en menos de 24 horas laborables con los siguientes pasos.',
-      en: 'Thanks for reaching out. We will contact you within 24 business hours with the next steps.',
-      it: 'Grazie per averci scritto. Ti contatteremo entro 24 ore lavorative con i prossimi passi.',
-      pt: 'Obrigado por nos escrever. Entraremos em contato em menos de 24 horas úteis com os próximos passos.'
+      es: 'Se abrió WhatsApp con tu solicitud ya escrita: solo pulsa enviar. Te respondemos en menos de 24 horas laborables.',
+      en: 'WhatsApp opened with your request already written: just tap send. We reply within 24 business hours.',
+      it: 'Si è aperto WhatsApp con la tua richiesta già scritta: premi invia. Rispondiamo entro 24 ore lavorative.',
+      pt: 'O WhatsApp abriu com a sua solicitação já escrita: é só tocar em enviar. Respondemos em menos de 24 horas úteis.'
     },
     'form.success_again': {
       es: 'Enviar otra solicitud',

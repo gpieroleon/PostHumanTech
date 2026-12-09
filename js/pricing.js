@@ -22,10 +22,10 @@
        custom   → tienda con pagos en línea o proyecto a medida
      domain = dominio por año, lo paga el cliente aparte del precio de la web. */
   var PRICES = {
-    USD: { onepage: 149,    premium: 199,    site: 300,     catalog: 390,     custom: 500,     maintenance: 49,     domain: 15,    budgetLow: 500,     budgetHigh: 1500 },
-    COP: { onepage: 490000, premium: 690000, site: 1000000, catalog: 1300000, custom: 1700000, maintenance: 160000, domain: 50000, budgetLow: 1000000, budgetHigh: 3000000 },
-    /* EUR: conversión desde USD al cambio del 20-nov-2026 (1 USD = 0,91 EUR), redondeada */
-    EUR: { onepage: 139,    premium: 185,    site: 270,     catalog: 355,     custom: 450,     maintenance: 45,     domain: 14,    budgetLow: 500,     budgetHigh: 1500 }
+    USD: { onepage: 169,    premium: 239,    site: 399,     catalog: 490,     custom: 890,     maintenance: 49,     domain: 15,    budgetLow: 400,     budgetHigh: 1200 },
+    COP: { onepage: 690000, premium: 990000, site: 1590000, catalog: 1990000, custom: 2900000, maintenance: 160000, domain: 50000, budgetLow: 1500000, budgetHigh: 4000000 },
+    /* Tarifas del 08-dic-2026, según el mercado de cada zona: COP Colombia, EUR Europa (Italia), USD resto (referencia Venezuela/Latam) */
+    EUR: { onepage: 390,    premium: 590,    site: 890,     catalog: 1190,    custom: 1900,    maintenance: 45,     domain: 14,    budgetLow: 800,     budgetHigh: 2000 }
   };
 
   /* Países que ven euros: toda Europa (UE, EEE, Reino Unido, Suiza, Balcanes, microestados) */
@@ -74,6 +74,15 @@
 
   var current = 'USD';
 
+  /* WhatsApp del estudio: Colombia (precios en COP) → número colombiano; resto del mundo → número italiano */
+  var WHATSAPP = {
+    CO: { num: '573234517198', label: '+57 323 451 7198' },
+    INT: { num: '393514548616', label: '+39 351 454 8616' }
+  };
+  function whatsapp() { return current === 'COP' ? WHATSAPP.CO : WHATSAPP.INT; }
+  function waLink(text) { return 'https://wa.me/' + whatsapp().num + (text ? '?text=' + encodeURIComponent(text) : ''); }
+  window.PostHumanWhatsApp = { link: waLink, number: function () { return whatsapp().label; } };
+
   function render() {
     var table = PRICES[current];
     document.documentElement.setAttribute('data-currency', current);
@@ -94,6 +103,13 @@
       el.textContent = text
         .replace('{lo}', amount(table.budgetLow, current))
         .replace('{hi}', amount(table.budgetHigh, current));
+    });
+
+    document.querySelectorAll('[data-wa]').forEach(function (el) {
+      el.setAttribute('href', waLink(I18n ? I18n.t('wa.hello') : ''));
+    });
+    document.querySelectorAll('[data-wa-num]').forEach(function (el) {
+      el.textContent = whatsapp().label;
     });
 
     var hidden = document.getElementById('fCurrency');

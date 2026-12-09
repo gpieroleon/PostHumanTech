@@ -330,6 +330,22 @@
         return;
       }
 
+      /* Se envía por WhatsApp: abre el chat con la solicitud ya escrita */
+      var WA = window.PostHumanWhatsApp;
+      if (WA) {
+        var sel = function (id) { var el = document.getElementById(id); return el && el.value ? el.options[el.selectedIndex].text : ''; };
+        var val = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        var lines = [
+          msg('wa.form_intro', 'Hola, quiero cotizar una web.'),
+          msg('form.name', 'Nombre') + ': ' + val('fName'),
+          msg('form.email', 'Correo') + ': ' + val('fEmail'),
+          msg('form.service', 'Tipo de proyecto') + ': ' + sel('fService')
+        ];
+        if (sel('fBudget') && document.getElementById('fBudget').value) lines.push(msg('form.budget', 'Presupuesto') + ': ' + sel('fBudget'));
+        lines.push('', val('fMsg'));
+        window.open(WA.link(lines.join('\n')), '_blank', 'noopener');
+      }
+
       form.hidden = true;
       formSuccess.hidden = false;
       formSuccess.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
